@@ -1,0 +1,2355 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة نفال للتكييف والأنظمة الكهروميكانيكية | NAFAL</title>
+
+    <!-- Meta SEO Headers -->
+    <meta name="description"
+        content="شركة نفال للتكييف والأنظمة الكهروميكانيكية - تصميم وتوريد وتركيب وصيانة أنظمة التكييف والتهوية والأعمال الكهروميكانيكية للمشاريع بمختلف قطاعاتها منذ عام 1993م.">
+    <meta name="keywords"
+        content="تكييف مركزي، كهروميكانيك، مقاول MEP، تكييف مخفي، مياه مبردة، VRF، التكييف الصحراوي، دكت، الرياض، صيانة تكييف">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Social Metadata -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="نفال للتكييف والأنظمة الكهروميكانيكية">
+    <meta property="og:description"
+        content="نصمم وننفذ أنظمة التكييف والتهوية والأعمال الكهروميكانيكية للمشاريع السكنية والتجارية والصناعية والحكومية منذ عام 1993م.">
+    <meta property="og:image" content="https://iili.io/CJqVnse.md.png">
+
+    <!-- Google Fonts Connection -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind & Icons Integration -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandNavy: '#0B3B5F',
+                        brandRed: '#C32031',
+                        brandCyan: '#008BCC',
+                        brandDark: '#121519',
+                        brandLight: '#FBFBFC',
+                        accentBlue: '#D6EBFF'
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        inter: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style type="text/tailwindcss">
+        [lang="ar"] .en-text { display: none !important; }
+        [lang="en"] .ar-text { display: none !important; }
+        
+        [lang="ar"] { font-family: 'Cairo', 'sans-serif'; }
+        [lang="en"] { font-family: 'Inter', 'sans-serif'; }
+
+        /* Custom Engineering Grid Blueprint Background */
+        .bg-blueprint {
+          background-color: #0B3B5F;
+          background-image: 
+            linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+          background-size: 24px 24px;
+        }
+
+        /* View Switching Logic for SPA Experience */
+        .page-view { display: none; opacity: 0; transition: opacity 0.35s ease-in-out; }
+        .page-view.active { display: block; opacity: 1; }
+
+        /* Advanced Animation Modifiers */
+        .fade-up { opacity: 0; transform: translateY(20px); transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+        .fade-up.visible { opacity: 1; transform: translateY(0); }
+        
+        .fade-right { opacity: 0; transform: translateX(20px); transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+        .fade-right.visible { opacity: 1; transform: translateX(0); }
+
+        .fade-left { opacity: 0; transform: translateX(-20px); transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+        .fade-left.visible { opacity: 1; transform: translateX(0); }
+
+        .fade-in { opacity: 0; transition: opacity 0.8s ease-out; }
+        .fade-in.visible { opacity: 1; }
+
+        .nefal-input {
+            @apply w-full bg-[#F5F5F5] border border-gray-200 rounded-lg px-4 py-3 text-[#121519] focus:outline-none focus:border-[#C32031] focus:ring-1 focus:ring-[#C32031] transition-colors;
+        }
+
+        /* Smooth Marquee Slider */
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            animation: marquee 28s linear infinite;
+        }
+    </style>
+</head>
+
+<body class="bg-brandLight text-brandDark antialiased overflow-x-hidden selection:bg-brandRed selection:text-white">
+
+    <header id="header" class="fixed w-full z-50 transition-all duration-300 bg-transparent py-4">
+        <div class="container mx-auto px-4 md:px-8 flex justify-between items-center">
+            <a href="#home"
+                class="flex items-center gap-2 cursor-pointer z-50 bg-white/95 p-2 rounded-lg backdrop-blur-sm lg:bg-transparent lg:p-0 transition-transform hover:scale-[1.02]">
+                <img src="https://iili.io/CJqVnse.md.png" id="main-logo" alt="Nefal Logo"
+                    class="h-10 md:h-14 w-auto transition-all">
+            </a>
+
+            <!-- Desktop Navigation Menu (Fully Separated Arabic/English) -->
+            <nav class="hidden lg:flex items-center gap-6">
+                <a href="#home"
+                    class="desktop-nav-link text-sm font-semibold transition-colors hover:text-brandRed text-gray-100">
+                    <span class="ar-text">الرئيسية</span><span class="en-text">Home</span>
+                </a>
+                <a href="#about"
+                    class="desktop-nav-link text-sm font-semibold transition-colors hover:text-brandRed text-gray-100">
+                    <span class="ar-text">عن نفال</span><span class="en-text">About Nefal</span>
+                </a>
+                <a href="#services"
+                    class="desktop-nav-link text-sm font-semibold transition-colors hover:text-brandRed text-gray-100">
+                    <span class="ar-text">الخدمات والأنظمة</span><span class="en-text">Services & Systems</span>
+                </a>
+                <a href="#calculator"
+                    class="desktop-nav-link text-sm font-semibold transition-colors hover:text-brandRed text-gray-100">
+                    <span class="ar-text">حاسبة الأحمال</span><span class="en-text">Load Estimator</span>
+                </a>
+                <a href="#projects"
+                    class="desktop-nav-link text-sm font-semibold transition-colors hover:text-brandRed text-gray-100">
+                    <span class="ar-text">مشاريعنا</span><span class="en-text">Our Projects</span>
+                </a>
+                <a href="#comparison"
+                    class="desktop-nav-link text-sm font-semibold transition-colors hover:text-brandRed text-gray-100">
+                    <span class="ar-text">مقارنة أنظمة التكييف</span><span class="en-text">AC Comparison</span>
+                </a>
+                <a href="#blog"
+                    class="desktop-nav-link text-sm font-semibold transition-colors hover:text-brandRed text-gray-100">
+                    <span class="ar-text">المقالات الهندسية</span><span class="en-text">Engineering Articles</span>
+                </a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <!-- Dual Language Switcher Button -->
+                <button onclick="toggleLanguage()"
+                    class="bg-white/10 hover:bg-white/20 border border-white/20 text-white rounded-lg px-3 py-1.5 text-xs font-bold transition-all backdrop-blur-sm shadow flex items-center gap-1.5"
+                    id="lang-btn">
+                    <i data-lucide="languages" class="w-4 h-4"></i>
+                    <span class="ar-text">English</span>
+                    <span class="en-text">العربية</span>
+                </button>
+
+                <!-- Call to Action button -->
+                <a href="#quote" id="desktop-cta-btn"
+                    class="hidden md:flex items-center gap-2 px-5 py-2.5 rounded text-sm font-bold transition-all bg-white text-brandRed hover:bg-gray-100 shadow-lg">
+                    <span class="ar-text">اطلب عرض سعر</span><span class="en-text">Request Quote</span>
+                </a>
+
+                <!-- Mobile menu burger trigger -->
+                <button id="mobile-menu-btn"
+                    class="lg:hidden p-2.5 bg-white/95 rounded-lg backdrop-blur-sm shadow-md flex items-center justify-center transition-all active:scale-95">
+                    <i data-lucide="menu" id="mobile-menu-icon" class="text-brandNavy w-6 h-6 transition-colors"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu"
+            class="hidden lg:hidden absolute top-full left-0 w-full bg-white shadow-xl border-t border-gray-100 flex-col py-6 px-6 gap-4 z-40">
+            <a href="#home"
+                class="mobile-nav-link text-brandDark font-semibold border-b border-gray-50 pb-2 hover:text-brandRed transition-colors">
+                <span class="ar-text">الرئيسية</span><span class="en-text">Home</span>
+            </a>
+            <a href="#about"
+                class="mobile-nav-link text-brandDark font-semibold border-b border-gray-50 pb-2 hover:text-brandRed transition-colors">
+                <span class="ar-text">عن نفال</span><span class="en-text">About Nefal</span>
+            </a>
+            <a href="#services"
+                class="mobile-nav-link text-brandDark font-semibold border-b border-gray-50 pb-2 hover:text-brandRed transition-colors">
+                <span class="ar-text">الخدمات والأنظمة</span><span class="en-text">Services & Systems</span>
+            </a>
+            <a href="#calculator"
+                class="mobile-nav-link text-brandDark font-semibold border-b border-gray-50 pb-2 hover:text-brandRed transition-colors">
+                <span class="ar-text">حاسبة الأحمال</span><span class="en-text">Load Estimator</span>
+            </a>
+            <a href="#projects"
+                class="mobile-nav-link text-brandDark font-semibold border-b border-gray-50 pb-2 hover:text-brandRed transition-colors">
+                <span class="ar-text">مشاريعنا</span><span class="en-text">Our Projects</span>
+            </a>
+            <a href="#comparison"
+                class="mobile-nav-link text-brandDark font-semibold border-b border-gray-50 pb-2 hover:text-brandRed transition-colors">
+                <span class="ar-text">مقارنة أنظمة التكييف</span><span class="en-text">AC Comparison</span>
+            </a>
+            <a href="#blog"
+                class="mobile-nav-link text-brandDark font-semibold border-b border-gray-50 pb-2 hover:text-brandRed transition-colors">
+                <span class="ar-text">المقالات الهندسية</span><span class="en-text">Engineering Articles</span>
+            </a>
+            <a href="#quote"
+                class="mobile-nav-link text-center w-full bg-brandRed hover:bg-red-800 text-white py-3 rounded-lg font-bold mt-2 transition-colors shadow">
+                <span class="ar-text">اطلب عرض سعر</span><span class="en-text">Request Quote</span>
+            </a>
+        </div>
+    </header>
+
+    <main id="view-home" class="page-view active">
+
+        <!-- Hero Section with Smooth Gradient Overlay -->
+        <section class="relative min-h-screen flex items-center pt-32 pb-24 lg:py-0 bg-brandNavy overflow-hidden">
+            <div class="absolute inset-0 z-0 fade-in">
+                <!-- Configured requested background image to meet pristine contrast rules -->
+                <img src="https://i.postimg.cc/pr2X4B33/03e06f72-91ea-4a20-9aad-20712274453a.webp"
+                    alt="Nefal HVAC Plant" class="w-full h-full object-cover opacity-35">
+                <div
+                    class="absolute inset-0 bg-gradient-to-r from-brandNavy/95 via-brandNavy/75 to-transparent mix-blend-multiply">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-brandDark/90 via-transparent to-transparent"></div>
+            </div>
+
+            <div class="container mx-auto px-4 md:px-8 relative z-10 grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-9 text-white">
+                    <div
+                        class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brandRed/20 border border-brandRed/40 text-xs sm:text-sm mb-6 backdrop-blur-sm text-white fade-up">
+                        <span class="w-2.5 h-2.5 rounded-full bg-brandRed animate-pulse"></span>
+                        <span class="ar-text">مقاول تكييف وأعمال كهروميكانيكية منذ عام 1993</span>
+                        <span class="en-text">HVAC & MEP Contractor Since 1993</span>
+                    </div>
+
+                    <h1
+                        class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-[1.15] mb-6 fade-up delay-100 tracking-tight">
+                        <span class="ar-text">نفال للتكييف والأنظمة الكهروميكانيكية</span>
+                        <span class="en-text">NAFAL for HVAC & Electromechanical Systems</span>
+                    </h1>
+
+                    <p
+                        class="text-base sm:text-lg md:text-xl text-[#D6EBFF] font-light max-w-3xl leading-relaxed mb-10 fade-up delay-200">
+                        <span class="ar-text">نصمم وننفذ أنظمة التكييف والتهوية والأعمال الكهروميكانيكية للمشاريع
+                            السكنية والتجارية والصناعية والحكومية، من الدراسة الفنية وحساب الأحمال، مرورًا بالتوريد
+                            والتنفيذ، وصولًا إلى الاختبار والتشغيل والتسليم.</span>
+                        <span class="en-text">We design and execute air conditioning, ventilation, and electromechanical
+                            works for residential, commercial, industrial, and governmental projects, starting from
+                            technical study and heat load calculations, through supply and implementation, up to
+                            testing, commissioning, and handover.</span>
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 fade-up delay-300">
+                        <a href="#quote"
+                            class="bg-brandRed hover:bg-red-800 text-white px-8 py-4 rounded-lg font-bold text-lg transition-all shadow-lg shadow-brandRed/30 flex items-center justify-center gap-2">
+                            <span class="ar-text">اطلب دراسة مشروعك</span><span class="en-text">Submit Your
+                                Project</span>
+                            <i data-lucide="arrow-left" class="w-5 h-5 rtl:block ltr:hidden"></i>
+                            <i data-lucide="arrow-right" class="w-5 h-5 ltr:block rtl:hidden"></i>
+                        </a>
+                        <a href="#calculator"
+                            class="bg-[#008BCC] hover:bg-blue-700 text-white px-8 py-4 rounded-lg font-bold text-lg transition-all shadow-lg flex items-center justify-center gap-2">
+                            <i data-lucide="calculator" class="w-5 h-5"></i>
+                            <span class="ar-text">حاسبة الأحمال التقديرية</span><span class="en-text">Cooling
+                                Calculator</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section
+            class="bg-white border-b border-gray-100 relative z-20 -mt-10 mx-4 md:mx-8 rounded-xl shadow-xl overflow-hidden fade-up">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-px bg-gray-100">
+                <div
+                    class="p-6 bg-white flex flex-col items-center justify-center text-center gap-2 hover:bg-brandLight transition-all">
+                    <span class="text-3xl font-black text-brandRed font-sans">1993</span>
+                    <span class="text-xs md:text-sm font-bold text-brandDark">
+                        <span class="ar-text">سنة التأسيس</span><span class="en-text">Establishment Year</span>
+                    </span>
+                </div>
+                <div
+                    class="p-6 bg-white flex flex-col items-center justify-center text-center gap-2 hover:bg-brandLight transition-all">
+                    <span class="text-3xl font-black text-brandCyan font-sans">30+</span>
+                    <span class="text-xs md:text-sm font-bold text-brandDark">
+                        <span class="ar-text">عاماً من الخبرة</span><span class="en-text">Years of Experience</span>
+                    </span>
+                </div>
+                <div
+                    class="p-6 bg-white flex flex-col items-center justify-center text-center gap-2 hover:bg-brandLight transition-all">
+                    <span class="text-3xl font-black text-brandRed font-sans">9000+</span>
+                    <span class="text-xs md:text-sm font-bold text-brandDark">
+                        <span class="ar-text">مشروع منفذ</span><span class="en-text">Completed Projects</span>
+                    </span>
+                </div>
+                <div
+                    class="p-6 bg-white flex flex-col items-center justify-center text-center gap-2 hover:bg-brandLight transition-all">
+                    <span class="text-3xl font-black text-brandCyan font-sans">2</span>
+                    <span class="text-xs md:text-sm font-bold text-brandDark">
+                        <span class="ar-text">فرعان في المملكة</span><span class="en-text">Branches in KSA</span>
+                    </span>
+                </div>
+                <div
+                    class="p-6 bg-white flex flex-col items-center justify-center text-center gap-2 hover:bg-brandLight transition-all col-span-2 md:col-span-1">
+                    <span class="text-lg md:text-xl font-black text-[#008BCC]">
+                        <span class="ar-text">فريق هندسي وفني</span><span class="en-text">Engineering Team</span>
+                    </span>
+                    <span class="text-xs md:text-sm font-semibold text-brandDark">
+                        <span class="ar-text">متخصص في التصميم والتنفيذ والتشغيل</span><span class="en-text">Specialized
+                            in design, execution & commissioning</span>
+                    </span>
+                </div>
+            </div>
+            <!-- Compliance Notification Update -->
+            <div class="bg-brandNavy text-white py-3 px-6 text-center text-xs md:text-sm font-semibold">
+                <i data-lucide="shield-check" class="inline w-4 h-4 mr-1 ml-1"></i>
+                <span class="ar-text">التزام بالمعايير الفنية ومتطلبات المشروع</span>
+                <span class="en-text">Commitment to technical standards and project requirements</span>
+            </div>
+        </section>
+
+        <section class="py-24 bg-white">
+            <div class="container mx-auto px-4 md:px-8">
+                <div class="grid lg:grid-cols-12 gap-16 items-center">
+                    <div class="lg:col-span-6 fade-right">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="h-1 w-10 bg-brandRed rounded-full"></span>
+                            <span class="text-brandRed font-extrabold text-sm uppercase tracking-wider">
+                                <span class="ar-text">من نحن</span><span class="en-text">Who We Are</span>
+                            </span>
+                        </div>
+                        <h2 class="text-3xl md:text-4xl font-extrabold text-brandDark mb-6 leading-tight">
+                            <span class="ar-text">خبرة هندسية متكاملة في التكييف والأعمال الكهروميكانيكية</span>
+                            <span class="en-text">Integrated Engineering Experience in HVAC & MEP</span>
+                        </h2>
+                        <p class="text-gray-600 leading-relaxed mb-6">
+                            <span class="ar-text">تأسست نفال عام 1993 في المملكة العربية السعودية، كشركة متخصصة في تنفيذ
+                                أنظمة التكييف والتهوية والأعمال الكهروميكانيكية للمشاريع بمختلف قطاعاتها. نعمل مع
+                                الأفراد، الشركات، المقاولين، المكاتب الاستشارية، المطورين، والجهات الحكومية على تقديم
+                                حلول عملية ومدروسة تبدأ من فهم احتياج المشروع، ودراسة المخططات، وحساب الأحمال، ثم تنفيذ
+                                الأعمال وفق متطلبات الجودة السلامة والتشغيل. تجمع نفال بين الخبرة الميدانية، الفريق
+                                الهندسي والفني، والقدرة على تنفيذ نطاقات متعددة تشمل التكييف، مجاري الهواء، الكهرباء،
+                                مكافحة الحريق، السباكة، والتشغيل والصيانة.</span>
+                            <span class="en-text">Nefal was established in 1993 in the Kingdom of Saudi Arabia, as a
+                                specialized company in executing air conditioning, ventilation, and electromechanical
+                                systems for projects across various sectors. We work with individuals, companies,
+                                contractors, consulting offices, developers, and government agencies to provide
+                                practical and studied solutions starting from understanding project requirements,
+                                studying blueprints, calculating loads, and then executing works in accordance with
+                                quality, safety, and operational requirements. Nefal combines field expertise,
+                                specialized engineering and technical teams, and the capability to execute multiple
+                                scopes including AC, ductwork, electricity, firefighting, plumbing, and O&M.</span>
+                        </p>
+                        <a href="#about"
+                            class="text-brandRed font-black hover:text-red-800 transition-colors inline-flex items-center gap-2 group">
+                            <span class="ar-text">اقرأ المزيد عن تاريخنا وقيمنا</span><span class="en-text">Discover Our
+                                Full History</span>
+                            <i data-lucide="arrow-left"
+                                class="w-5 h-5 group-hover:-translate-x-1.5 transition-transform rtl:inline-block hidden"></i>
+                            <i data-lucide="arrow-right"
+                                class="w-5 h-5 group-hover:translate-x-1.5 transition-transform ltr:inline-block hidden"></i>
+                        </a>
+                    </div>
+                    <div class="lg:col-span-6 relative fade-left">
+                        <div
+                            class="absolute inset-0 bg-brandRed rounded-3xl transform -rotate-2 scale-[1.03] opacity-10">
+                        </div>
+                        <!-- Updated Home Section Image with f4c0ee8c-4efa-4204-b2ab-3cab81e8854a.webp as requested -->
+                        <img src="https://i.postimg.cc/CKgycx3P/f4c0ee8c-4efa-4204-b2ab-3cab81e8854a.webp"
+                            alt="Nefal Operations"
+                            class="relative z-10 rounded-2xl shadow-2xl object-cover h-[350px] md:h-[450px] w-full">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-white border-t border-b border-gray-100 overflow-hidden">
+            <div class="container mx-auto px-4 md:px-8 mb-8 text-center">
+                <h3 class="text-xl md:text-2xl font-black text-brandDark mb-3">
+                    <span class="ar-text">نتعامل مع أبرز العلامات العالمية في أنظمة التكييف</span>
+                    <span class="en-text">We Work with Leading Global HVAC Brands</span>
+                </h3>
+                <p class="text-sm text-gray-500 max-w-2xl mx-auto">
+                    <span class="ar-text">تعمل نفال على توريد وتنفيذ أنظمة تكييف من علامات عالمية موثوقة، بما يتناسب مع
+                        متطلبات كل مشروع من حيث القدرة، الكفاءة، الاعتمادات، التشغيل، وسهولة الصيانة.</span>
+                    <span class="en-text">Nefal supplies and implements air conditioning systems from trusted global
+                        brands, tailoring solutions to each project's capacity, efficiency, certifications, operation,
+                        and maintenance ease.</span>
+                </p>
+            </div>
+
+            <!-- Real visual logos section built inside marquee tracks with reliable URLs and backup labels -->
+            <div class="relative w-full overflow-hidden bg-white py-6 border-y border-gray-100" dir="ltr">
+                <div class="inline-flex gap-16 md:gap-24 animate-marquee whitespace-nowrap items-center">
+                    <!-- Track 1 -->
+                    <div class="flex items-center gap-16 md:gap-24 shrink-0">
+                        <div class="flex flex-col items-center justify-center">
+                            <img src="https://logo.clearbit.com/daikin.com" alt="Daikin"
+                                class="h-8 md:h-12 w-auto max-w-[120px] object-contain filter grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span
+                                class="hidden font-extrabold text-brandNavy tracking-wider font-sans text-sm md:text-base px-3 py-1.5 bg-brandLight rounded-md border border-gray-200">DAIKIN</span>
+                        </div>
+                        <div class="flex flex-col items-center justify-center">
+                            <img src="https://logo.clearbit.com/trane.com" alt="Trane"
+                                class="h-8 md:h-12 w-auto max-w-[120px] object-contain filter grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span
+                                class="hidden font-extrabold text-brandNavy tracking-wider font-sans text-sm md:text-base px-3 py-1.5 bg-brandLight rounded-md border border-gray-200">TRANE</span>
+                        </div>
+                        <div class="flex flex-col items-center justify-center">
+                            <img src="https://logo.clearbit.com/carrier.com" alt="Carrier"
+                                class="h-8 md:h-12 w-auto max-w-[120px] object-contain filter grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span
+                                class="hidden font-extrabold text-brandNavy tracking-wider font-sans text-sm md:text-base px-3 py-1.5 bg-brandLight rounded-md border border-gray-200">CARRIER</span>
+                        </div>
+                        <div class="flex flex-col items-center justify-center">
+                            <img src="https://logo.clearbit.com/johnsoncontrols.com" alt="York"
+                                class="h-8 md:h-12 w-auto max-w-[120px] object-contain filter grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span
+                                class="hidden font-extrabold text-brandNavy tracking-wider font-sans text-sm md:text-base px-3 py-1.5 bg-brandLight rounded-md border border-gray-200">YORK</span>
+                        </div>
+                        <div class="flex flex-col items-center justify-center">
+                            <img src="https://logo.clearbit.com/lg.com" alt="LG"
+                                class="h-8 md:h-12 w-auto max-w-[120px] object-contain filter grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span
+                                class="hidden font-extrabold text-brandNavy tracking-wider font-sans text-sm md:text-base px-3 py-1.5 bg-brandLight rounded-md border border-gray-200">LG</span>
+                        </div>
+                        <div class="flex flex-col items-center justify-center">
+                            <img src="https://logo.clearbit.com/gree.com.cn" alt="Gree"
+                                class="h-8 md:h-12 w-auto max-w-[120px] object-contain filter grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span
+                                class="hidden font-extrabold text-brandNavy tracking-wider font-sans text-sm md:text-base px-3 py-1.5 bg-brandLight rounded-md border border-gray-200">GREE</span>
+                        </div>
+                        <div class="flex flex-col items-center justify-center">
+                            <img src="https://logo.clearbit.com/fujitsu-general.com" alt="Fuji"
+                                class="h-8 md:h-12 w-auto max-w-[120px] object-contain filter grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span
+                                class="hidden font-extrabold text-brandNavy tracking-wider font-sans text-sm md:text-base px-3 py-1.5 bg-brandLight rounded-md border border-gray-200">FUJI</span>
+                        </div>
+                        <div class="flex flex-col items-center justify-center">
+                            <img src="https://logo.clearbit.com/toshiba.co.jp" alt="Toshiba"
+                                class="h-8 md:h-12 w-auto max-w-[120px] object-contain filter grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span
+                                class="hidden font-extrabold text-brandNavy tracking-wider font-sans text-sm md:text-base px-3 py-1.5 bg-brandLight rounded-md border border-gray-200">TOSHIBA</span>
+                        </div>
+                    </div>
+                    <!-- Track 2 (Duplicate for seamless marquee cycle) -->
+                    <div class="flex items-center gap-16 md:gap-24 shrink-0" aria-hidden="true">
+                        <div class="flex flex-col items-center justify-center">
+                            <img src="https://logo.clearbit.com/daikin.com" alt="Daikin"
+                                class="h-8 md:h-12 w-auto max-w-[120px] object-contain filter grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span
+                                class="hidden font-extrabold text-brandNavy tracking-wider font-sans text-sm md:text-base px-3 py-1.5 bg-brandLight rounded-md border border-gray-200">DAIKIN</span>
+                        </div>
+                        <div class="flex flex-col items-center justify-center">
+                            <img src="https://logo.clearbit.com/trane.com" alt="Trane"
+                                class="h-8 md:h-12 w-auto max-w-[120px] object-contain filter grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span
+                                class="hidden font-extrabold text-brandNavy tracking-wider font-sans text-sm md:text-base px-3 py-1.5 bg-brandLight rounded-md border border-gray-200">TRANE</span>
+                        </div>
+                        <div class="flex flex-col items-center justify-center">
+                            <img src="https://logo.clearbit.com/carrier.com" alt="Carrier"
+                                class="h-8 md:h-12 w-auto max-w-[120px] object-contain filter grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span
+                                class="hidden font-extrabold text-brandNavy tracking-wider font-sans text-sm md:text-base px-3 py-1.5 bg-brandLight rounded-md border border-gray-200">CARRIER</span>
+                        </div>
+                        <div class="flex flex-col items-center justify-center">
+                            <img src="https://logo.clearbit.com/johnsoncontrols.com" alt="York"
+                                class="h-8 md:h-12 w-auto max-w-[120px] object-contain filter grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span
+                                class="hidden font-extrabold text-brandNavy tracking-wider font-sans text-sm md:text-base px-3 py-1.5 bg-brandLight rounded-md border border-gray-200">YORK</span>
+                        </div>
+                        <div class="flex flex-col items-center justify-center">
+                            <img src="https://logo.clearbit.com/lg.com" alt="LG"
+                                class="h-8 md:h-12 w-auto max-w-[120px] object-contain filter grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span
+                                class="hidden font-extrabold text-brandNavy tracking-wider font-sans text-sm md:text-base px-3 py-1.5 bg-brandLight rounded-md border border-gray-200">LG</span>
+                        </div>
+                        <div class="flex flex-col items-center justify-center">
+                            <img src="https://logo.clearbit.com/gree.com.cn" alt="Gree"
+                                class="h-8 md:h-12 w-auto max-w-[120px] object-contain filter grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span
+                                class="hidden font-extrabold text-brandNavy tracking-wider font-sans text-sm md:text-base px-3 py-1.5 bg-brandLight rounded-md border border-gray-200">GREE</span>
+                        </div>
+                        <div class="flex flex-col items-center justify-center">
+                            <img src="https://logo.clearbit.com/fujitsu-general.com" alt="Fuji"
+                                class="h-8 md:h-12 w-auto max-w-[120px] object-contain filter grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span
+                                class="hidden font-extrabold text-brandNavy tracking-wider font-sans text-sm md:text-base px-3 py-1.5 bg-brandLight rounded-md border border-gray-200">FUJI</span>
+                        </div>
+                        <div class="flex flex-col items-center justify-center">
+                            <img src="https://logo.clearbit.com/toshiba.co.jp" alt="Toshiba"
+                                class="h-8 md:h-12 w-auto max-w-[120px] object-contain filter grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <span
+                                class="hidden font-extrabold text-brandNavy tracking-wider font-sans text-sm md:text-base px-3 py-1.5 bg-brandLight rounded-md border border-gray-200">TOSHIBA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-brandLight">
+            <div class="container mx-auto px-4 md:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-20 fade-up">
+                    <span class="text-brandRed font-extrabold text-sm uppercase tracking-widest block mb-3">
+                        <span class="ar-text">الخدمات والأنظمة الهندسية</span><span class="en-text">Engineering Systems
+                            & Services</span>
+                    </span>
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-brandDark mb-4">
+                        <span class="ar-text">حلول متكاملة من الدراسة إلى التشغيل</span>
+                        <span class="en-text">Integrated Solutions from Studies to O&M</span>
+                    </h2>
+                    <p class="text-gray-600">
+                        <span class="ar-text">لا يقتصر دور نفال على توريد وتركيب أنظمة التكييف، بل نقدم حلولًا هندسية
+                            متكاملة تشمل دراسة المشروع، اختيار النظام المناسب، التوريد، التنفيذ، الاختبار، التشغيل،
+                            والصيانة. نخدم المشاريع السكنية والتجارية والصناعية والحكومية، مع التركيز على جودة التنفيذ،
+                            كفاءة التشغيل، وسهولة الصيانة بعد التسليم.</span>
+                        <span class="en-text">NAFAL's role is not limited to supplying and installing AC units, we offer
+                            integrated engineering solutions including project study, system selection, supply,
+                            execution, testing, commissioning, and maintenance. We serve residential, commercial,
+                            industrial, and governmental projects with focus on execution quality, operational
+                            efficiency, and easy post-handover maintenance.</span>
+                    </p>
+                </div>
+
+                <!-- Main Services 6 Cards -->
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div
+                        class="bg-white p-8 rounded-2xl border border-gray-100 hover:shadow-2xl hover:-translate-y-1.5 transition-all group flex flex-col justify-between">
+                        <div>
+                            <div
+                                class="w-14 h-14 bg-brandLight rounded-xl flex items-center justify-center text-brandCyan group-hover:bg-brandCyan group-hover:text-white transition-all mb-6">
+                                <i data-lucide="wind" class="w-8 h-8"></i>
+                            </div>
+                            <h3
+                                class="text-xl font-bold text-brandDark mb-3 group-hover:text-brandCyan transition-colors">
+                                <span class="ar-text">أنظمة التكييف والتهوية</span><span class="en-text">HVAC
+                                    Systems</span>
+                            </h3>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                                <span class="ar-text">تنفيذ أنظمة التكييف المركزية والمخفية، وأنظمة المياه المبردة،
+                                    وأنظمة تدفق الفريون المتغير، والباكج، والتكييف الصحراوي، والدكت، والتهوية، بما
+                                    يتناسب مع طبيعة المشروع ومتطلبات التشغيل.</span>
+                                <span class="en-text">Execution of central, concealed, chilled water, VRF/VRV, package,
+                                    desert cooling, duct, and ventilation systems customized to project metrics.</span>
+                            </p>
+                        </div>
+                        <a href="#services?sys=hvac" class="text-brandRed font-bold text-sm flex items-center gap-1.5">
+                            <span class="ar-text">استعرض أنظمة التكييف</span><span class="en-text">Explore HVAC
+                                Systems</span>
+                            <i data-lucide="arrow-left" class="w-4 h-4 mt-0.5"></i>
+                        </a>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div
+                        class="bg-white p-8 rounded-2xl border border-gray-100 hover:shadow-2xl hover:-translate-y-1.5 transition-all group flex flex-col justify-between">
+                        <div>
+                            <div
+                                class="w-14 h-14 bg-brandLight rounded-xl flex items-center justify-center text-brandRed group-hover:bg-brandRed group-hover:text-white transition-all mb-6">
+                                <i data-lucide="zap" class="w-8 h-8"></i>
+                            </div>
+                            <h3
+                                class="text-xl font-bold text-brandDark mb-3 group-hover:text-brandRed transition-colors">
+                                <span class="ar-text">الأعمال الكهربائية</span><span class="en-text">Electrical
+                                    Works</span>
+                            </h3>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                                <span class="ar-text">تنفيذ الأعمال الكهربائية المرتبطة بالمشاريع، بما يشمل لوحات
+                                    التوزيع، تمديدات الكابلات، مسارات الكابل تراي، التغذية الكهربائية، والربط مع أنظمة
+                                    التكييف والكهروميكانيك وفق متطلبات المشروع.</span>
+                                <span class="en-text">Execution of project-related electrical works including
+                                    distribution boards, cable runs, cable trays, power feeds, and integration with
+                                    HVAC/MEP lines.</span>
+                            </p>
+                        </div>
+                        <a href="#services?sys=electrical"
+                            class="text-brandRed font-bold text-sm flex items-center gap-1.5">
+                            <span class="ar-text">تفاصيل الأعمال الكهربائية</span><span class="en-text">Electrical
+                                Details</span>
+                            <i data-lucide="arrow-left" class="w-4 h-4 mt-0.5"></i>
+                        </a>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div
+                        class="bg-white p-8 rounded-2xl border border-gray-100 hover:shadow-2xl hover:-translate-y-1.5 transition-all group flex flex-col justify-between">
+                        <div>
+                            <div
+                                class="w-14 h-14 bg-brandLight rounded-xl flex items-center justify-center text-brandCyan group-hover:bg-brandCyan group-hover:text-white transition-all mb-6">
+                                <i data-lucide="shield-alert" class="w-8 h-8"></i>
+                            </div>
+                            <h3
+                                class="text-xl font-bold text-brandDark mb-3 group-hover:text-brandCyan transition-colors">
+                                <span class="ar-text">أنظمة مكافحة الحريق والسلامة</span><span class="en-text">Fire
+                                    Fighting Systems</span>
+                            </h3>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                                <span class="ar-text">تنفيذ أنظمة مكافحة الحريق والسلامة وفق متطلبات المشروع والاعتمادات
+                                    المطلوبة، بما يشمل شبكات الرشاشات، المضخات، الأنابيب، والربط مع متطلبات السلامة
+                                    والدفاع المدني حسب نطاق العمل.</span>
+                                <span class="en-text">Implementation of fire protection and safety systems matching
+                                    project parameters and Civil Defense standards.</span>
+                            </p>
+                        </div>
+                        <a href="#services?sys=fire" class="text-brandRed font-bold text-sm flex items-center gap-1.5">
+                            <span class="ar-text">تفاصيل أنظمة مكافحة الحريق</span><span class="en-text">Fire Fighting
+                                Details</span>
+                            <i data-lucide="arrow-left" class="w-4 h-4 mt-0.5"></i>
+                        </a>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div
+                        class="bg-white p-8 rounded-2xl border border-gray-100 hover:shadow-2xl hover:-translate-y-1.5 transition-all group flex flex-col justify-between">
+                        <div>
+                            <div
+                                class="w-14 h-14 bg-brandLight rounded-xl flex items-center justify-center text-brandRed group-hover:bg-brandRed group-hover:text-white transition-all mb-6">
+                                <i data-lucide="droplet" class="w-8 h-8"></i>
+                            </div>
+                            <h3
+                                class="text-xl font-bold text-brandDark mb-3 group-hover:text-brandRed transition-colors">
+                                <span class="ar-text">الأعمال الصحية والسباكة</span><span class="en-text">Plumbing &
+                                    Sanitary</span>
+                            </h3>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                                <span class="ar-text">تنفيذ شبكات التغذية والصرف، خطوط المياه، غرف المضخات، العزل،
+                                    والتمديدات الصحية للمشاريع السكنية والتجارية والصناعية، وفق متطلبات المشروع
+                                    والمخططات المعتمدة.</span>
+                                <span class="en-text">Execution of water feeding, drainage networks, pipelines, pump
+                                    rooms, insulation, and sanitary layouts matching approved plans.</span>
+                            </p>
+                        </div>
+                        <a href="#services?sys=plumbing"
+                            class="text-brandRed font-bold text-sm flex items-center gap-1.5">
+                            <span class="ar-text">تفاصيل أعمال السباكة</span><span class="en-text">Plumbing
+                                Details</span>
+                            <i data-lucide="arrow-left" class="w-4 h-4 mt-0.5"></i>
+                        </a>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div
+                        class="bg-white p-8 rounded-2xl border border-gray-100 hover:shadow-2xl hover:-translate-y-1.5 transition-all group flex flex-col justify-between">
+                        <div>
+                            <div
+                                class="w-14 h-14 bg-brandLight rounded-xl flex items-center justify-center text-brandCyan group-hover:bg-brandCyan group-hover:text-white transition-all mb-6">
+                                <i data-lucide="file-spreadsheet" class="w-8 h-8"></i>
+                            </div>
+                            <h3
+                                class="text-xl font-bold text-brandDark mb-3 group-hover:text-brandCyan transition-colors">
+                                <span class="ar-text">التصميم والدراسة الهندسية</span><span class="en-text">Engineering
+                                    Design</span>
+                            </h3>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                                <span class="ar-text">إعداد دراسات الأحمال الحرارية، مراجعة المخططات، إعداد الرسومات
+                                    التنفيذية، وتنسيق الأنظمة الكهروميكانيكية بما يقلل التعارضات أثناء التنفيذ.</span>
+                                <span class="en-text">Preparation of thermal load calculations, blueprint reviews,
+                                    detailed Shop Drawings, and coordinate MEP designs to minimize clash issues.</span>
+                            </p>
+                        </div>
+                        <a href="#services?sys=design"
+                            class="text-brandRed font-bold text-sm flex items-center gap-1.5">
+                            <span class="ar-text">اطلب دراسة مخططات</span><span class="en-text">Request Design
+                                Study</span>
+                            <i data-lucide="arrow-left" class="w-4 h-4 mt-0.5"></i>
+                        </a>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div
+                        class="bg-white p-8 rounded-2xl border border-gray-100 hover:shadow-2xl hover:-translate-y-1.5 transition-all group flex flex-col justify-between">
+                        <div>
+                            <div
+                                class="w-14 h-14 bg-brandLight rounded-xl flex items-center justify-center text-brandRed group-hover:bg-brandRed group-hover:text-white transition-all mb-6">
+                                <i data-lucide="wrench" class="w-8 h-8"></i>
+                            </div>
+                            <h3
+                                class="text-xl font-bold text-brandDark mb-3 group-hover:text-brandRed transition-colors">
+                                <span class="ar-text">التشغيل والصيانة</span><span class="en-text">Operations &
+                                    Maintenance</span>
+                            </h3>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                                <span class="ar-text">تقديم خدمات الصيانة الوقائية والتشغيل لأنظمة التكييف
+                                    والكهروميكانيك، مع فحص الأعطال، متابعة الأداء، اختبار التسريبات، تنظيف المكونات،
+                                    وضبط التشغيل بما يحافظ على كفاءة النظام واستمرارية عمله.</span>
+                                <span class="en-text">Providing preventive maintenance and diagnostic services for HVAC
+                                    and electromechanical equipment, ensuring durability.</span>
+                            </p>
+                        </div>
+                        <a href="https://wa.me/966539207180" target="_blank"
+                            class="bg-[#25D366] text-white hover:bg-green-600 px-6 py-3 rounded-lg font-bold text-sm flex items-center justify-center gap-2 transition-all shadow-md self-start">
+                            <i data-lucide="message-square" class="w-4 h-4"></i>
+                            <span class="ar-text">تواصل مع قسم الصيانة</span><span class="en-text">Contact
+                                Maintenance</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-brandDark text-white relative overflow-hidden">
+            <div class="absolute inset-0 bg-blueprint opacity-10"></div>
+            <div class="container mx-auto px-4 md:px-8 relative z-10">
+                <div class="max-w-3xl mb-16 fade-right">
+                    <span class="text-brandRed font-extrabold text-sm uppercase tracking-widest block mb-3">
+                        <span class="ar-text">الفارق الهندسي لنفال</span><span class="en-text">The NAFAL Engineering
+                            Edge</span>
+                    </span>
+                    <h2 class="text-3xl md:text-5xl font-extrabold mb-4">
+                        <span class="ar-text">لماذا تختار مختلف القطاعات نفال؟</span>
+                        <span class="en-text">Why Do Different Sectors Choose NAFAL?</span>
+                    </h2>
+                    <p class="text-gray-300">
+                        <span class="ar-text">لا تتعامل نفال مع التكييف كتركيب وحدات فقط، بل كمنظومة هندسية متكاملة تبدأ
+                            من دراسة المخططات، وحساب الأحمال، وتنسيق المسارات، ثم التنفيذ والاختبار والتشغيل. نخدم
+                            الأفراد، الشركات، المقاولين، المكاتب الاستشارية، المطورين العقاريين، والجهات الحكومية، من
+                            خلال حلول تناسب طبيعة كل مشروع ومتطلبات تشغيله.</span>
+                        <span class="en-text">NAFAL does not treat air conditioning merely as unit installation, but as
+                            an integrated engineering system that begins with blueprint study, load calculations, path
+                            coordination, and progresses through implementation, testing, and commissioning. We serve
+                            individuals, companies, contractors, consulting offices, real estate developers, and
+                            government entities, offering solutions that match each project's nature and operational
+                            needs.</span>
+                    </p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-white/5 border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-all">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-brandRed/20 text-brandRed flex items-center justify-center mb-6">
+                            <i data-lucide="calculator" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-3">
+                            <span class="ar-text">حسابات أحمال حرارية دقيقة</span><span class="en-text">Accurate
+                                Sizing</span>
+                        </h4>
+                        <p class="text-xs text-gray-400 leading-relaxed">
+                            <span class="ar-text">نراجع طبيعة المبنى، المساحات، الاستخدام، العزل, الواجهات، وعدد
+                                المستخدمين، للوصول إلى قدرة تبريد مناسبة تحقق الراحة وتقلل الهدر في الطاقة
+                                والتكلفة.</span>
+                            <span class="en-text">Analyzing structure layouts, spaces, usages, insulation, and glass
+                                factors to compute standard parameters.</span>
+                        </p>
+                    </div>
+
+                    <div class="bg-white/5 border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-all">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-brandCyan/20 text-brandCyan flex items-center justify-center mb-6">
+                            <i data-lucide="layers" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-3">
+                            <span class="ar-text">مخططات تنفيذية منسقة</span><span class="en-text">Shop Drawings</span>
+                        </h4>
+                        <p class="text-xs text-gray-400 leading-relaxed">
+                            <span class="ar-text">نعد مخططات تنفيذية تساعد على تنسيق مسارات الدكت، الأنابيب، الكهرباء،
+                                الحريق، والصرف، بما يقلل التعارضات أثناء التنفيذ داخل الموقع.</span>
+                            <span class="en-text">Preparing detailed coordinated plans to path cables and ducts cleanly,
+                                minimizing on-site construction clashes.</span>
+                        </p>
+                    </div>
+
+                    <div class="bg-white/5 border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-all">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-brandRed/20 text-brandRed flex items-center justify-center mb-6">
+                            <i data-lucide="gauge" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-3">
+                            <span class="ar-text">اختبارات الضغط والتشغيل</span><span class="en-text">Pressure
+                                Tests</span>
+                        </h4>
+                        <p class="text-xs text-gray-400 leading-relaxed">
+                            <span class="ar-text">ننفذ اختبارات الضغط والتسريب والعزل وتوازن الهواء حسب نوع النظام
+                                ومتطلبات المشروع، لضمان جاهزية النظام وكفاءة تشغيله قبل التسليم.</span>
+                            <span class="en-text">Running precise system checks, pressure tests, air balancing, and
+                                performance validation before formal handovers.</span>
+                        </p>
+                    </div>
+
+                    <div class="bg-white/5 border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-all">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-brandCyan/20 text-brandCyan flex items-center justify-center mb-6">
+                            <i data-lucide="user-check" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-3">
+                            <span class="ar-text">إشراف فني أثناء التنفيذ</span><span class="en-text">Technical
+                                Supervision</span>
+                        </h4>
+                        <p class="text-xs text-gray-400 leading-relaxed">
+                            <span class="ar-text">تتم الأعمال تحت إشراف فريق هندسي وفني متخصص لضمان جودة التنفيذ
+                                والالتزام بالمواصفات المعتمدة للمشروع.</span>
+                            <span class="en-text">Deploying specialized site engineers to check materials and execution
+                                matching project specifications.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-white">
+            <div class="container mx-auto px-4 md:px-8">
+                <div class="max-w-3xl mb-16 fade-right">
+                    <span class="text-brandCyan font-extrabold text-sm uppercase tracking-widest block mb-3">
+                        <span class="ar-text">القطاعات التي نخدمها</span><span class="en-text">Sectors We Serve</span>
+                    </span>
+                    <h2 class="text-3xl md:text-5xl font-extrabold mb-4">
+                        <span class="ar-text">حلول مناسبة لكل نوع مشروع</span>
+                        <span class="en-text">Tailored Solutions for Every Project Type</span>
+                    </h2>
+                    <p class="text-gray-600">
+                        <span class="ar-text">كل مشروع له متطلبات مختلفة في التكييف والتهوية والكهروميكانيك. لذلك تقدم
+                            نفال حلولًا تتناسب مع طبيعة الاستخدام، حجم المبنى، ساعات التشغيل، واحتياجات الصيانة
+                            المستقبلية.</span>
+                        <span class="en-text">Each project poses specific climate requirements. NAFAL delivers balanced
+                            HVAC designs adapting to structure usage, schedules, and O&M parameters.</span>
+                    </p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" id="sectors-grid-container">
+                    <!-- Populated Dynamically via JS in requested order -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <main id="view-about" class="page-view">
+        <section class="pt-32 pb-20 bg-brandNavy text-white relative overflow-hidden">
+            <div class="absolute inset-0 bg-blueprint opacity-20"></div>
+            <div class="container mx-auto px-4 md:px-8 relative z-10 text-center">
+                <h1 class="text-3xl sm:text-5xl font-extrabold mb-4">
+                    <span class="ar-text">عن نفال للتكييف والأنظمة الكهروميكانيكية</span><span class="en-text">About
+                        NAFAL</span>
+                </h1>
+                <p class="text-brandCyan font-bold tracking-wider uppercase text-sm sm:text-base">
+                    <span class="ar-text">خبرة هندسية متكاملة منذ عام 1993م في المملكة العربية السعودية</span>
+                    <span class="en-text">Integrated engineering experience since 1993 in Saudi Arabia</span>
+                </p>
+            </div>
+        </section>
+
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-4 md:px-8 max-w-5xl space-y-16">
+
+                <!-- Our Narrative and Story -->
+                <div class="grid lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-6 space-y-6 text-right ltr:text-left">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-brandRed"></span>
+                            <h3 class="text-2xl font-extrabold text-brandDark">
+                                <span class="ar-text">قصة النجاح والنمو والريادة</span><span class="en-text">Our Success
+                                    Story & Growth</span>
+                            </h3>
+                        </div>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            <span class="ar-text">منذ انطلاقتنا الأولى عام 1993م في مدينة الرياض، وضعت شركة نفال نصب
+                                عينيها تقديم نموذج هندسي فريد يحتذى به في قطاع حلول التبريد والأنظمة الكهروميكانيكية في
+                                المملكة العربية السعودية. على مدى أكثر من ثلاثة عقود، واكبنا النهضة العمرانية والتنموية
+                                الضخمة للبلاد، محولين التحديات الهندسية المعقدة إلى منجزات واقعية ومشاريع حية تتسم
+                                بالاستقرار التشغيلي وكفاءة استهلاك الطاقة.</span>
+                            <span class="en-text">Since our inception in 1993 in Riyadh, NAFAL has set out to deliver a
+                                unique engineering model in the HVAC and MEP sector of Saudi Arabia. Across three
+                                decades, we grew alongside KSA's architectural and developmental boom, transforming
+                                complex structural challenges into stable, power-efficient realities.</span>
+                        </p>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            <span class="ar-text">لقد تبلور نجاحنا من خلال إقامة البنى التحتية المتكاملة، مثل مصنعنا
+                                الآلي الحديث المخصص لتشكيل وتصنيع مجاري الهواء (الدكت) والمصمم بأعلى المقاييس العالمية،
+                                وتأسيس أقسام متخصصة تغطي كافة النطاقات الكهروميكانيكية من أعمال شبكات الكهرباء، السباكة
+                                والصرف، إلى جانب أنظمة مكافحة الحرائق المعتمدة دولياً.</span>
+                            <span class="en-text">Our growth crystallized in building a fully integrated local
+                                framework—such as our automated duct fabrication plant designed under international
+                                standards, and launching dedicated MEP units covering power distribution, utility
+                                pipelines, and UL-certified fire fighting setups.</span>
+                        </p>
+                    </div>
+                    <div class="lg:col-span-6">
+                        <!-- Updated about us section image with f4c0ee8c-4efa-4204-b2ab-3cab81e8854a.webp as requested -->
+                        <img src="https://i.postimg.cc/CKgycx3P/f4c0ee8c-4efa-4204-b2ab-3cab81e8854a.webp"
+                            alt="NAFAL Factory" class="rounded-2xl shadow-xl w-full h-80 object-cover">
+                    </div>
+                </div>
+
+                <!-- Strategic Vision, Mission & Values Grid -->
+                <div class="grid md:grid-cols-3 gap-8 pt-8">
+                    <div class="bg-brandLight p-8 rounded-xl border border-gray-150 text-right ltr:text-left">
+                        <div
+                            class="w-12 h-12 bg-brandNavy/10 text-brandNavy flex items-center justify-center rounded-lg mb-4">
+                            <i data-lucide="eye" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="font-extrabold text-lg text-brandNavy mb-2">
+                            <span class="ar-text">رؤيتنا</span><span class="en-text">Our Vision</span>
+                        </h4>
+                        <p class="text-xs text-gray-500 leading-relaxed">
+                            <span class="ar-text">أن نكون الشريك الهندسي الأول والأكثر موثوقية في تنفيذ الأنظمة
+                                الكهروميكانيكية وحلول التكييف المتكاملة على مستوى المملكة العربية السعودية، متبعين أرقى
+                                معايير الجودة والاستدامة وكفاءة الطاقة.</span>
+                            <span class="en-text">To remain the premier, most-trusted engineering contractor executing
+                                HVAC and MEP projects in Saudi Arabia, championing strict safety, durability, and
+                                extreme energy-saving frameworks.</span>
+                        </p>
+                    </div>
+
+                    <div class="bg-brandLight p-8 rounded-xl border border-gray-150 text-right ltr:text-left">
+                        <div
+                            class="w-12 h-12 bg-brandRed/10 text-brandRed flex items-center justify-center rounded-lg mb-4">
+                            <i data-lucide="send" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="font-extrabold text-lg text-brandRed mb-2">
+                            <span class="ar-text">رسالتنا</span><span class="en-text">Our Mission</span>
+                        </h4>
+                        <p class="text-xs text-gray-500 leading-relaxed">
+                            <span class="ar-text">تقديم حلول وأعمال هندسية متكاملة تبدأ من دراسة المخططات الدقيقة وحساب
+                                الأحمال الحرارية، مروراً بالتوريد والتركيب والتشغيل الميداني، لضمان أعلى مستويات الراحة
+                                والأمان لشركائنا بجميع القطاعات.</span>
+                            <span class="en-text">To offer completely coordinated engineering setups, running meticulous
+                                heat load calculations (HAP) and executing robust installations to safeguard user
+                                comfort and operational continuity.</span>
+                        </p>
+                    </div>
+
+                    <div class="bg-brandLight p-8 rounded-xl border border-gray-150 text-right ltr:text-left">
+                        <div
+                            class="w-12 h-12 bg-brandCyan/10 text-brandCyan flex items-center justify-center rounded-lg mb-4">
+                            <i data-lucide="award" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="font-extrabold text-lg text-brandCyan mb-2">
+                            <span class="ar-text">قيمنا الجوهرية</span><span class="en-text">Core Values</span>
+                        </h4>
+                        <p class="text-xs text-gray-500 leading-relaxed">
+                            <span class="ar-text">تلتزم نفال بمجموعة من القيم الراسخة التي تحكم وتوجه عملنا اليومي:
+                                النزاهة الهندسية الشاملة، الجودة الفائقة غير القابلة للمساومة، الالتزام التام بسلامة
+                                الأفراد، ومطابقة الأكواد والمقاييس الوطنية والدولية.</span>
+                            <span class="en-text">NAFAL is anchored in institutional values: technical integrity,
+                                uncompromised structural quality, absolute occupational safety, and complete alignment
+                                with building standards.</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Accreditations & Registry Info -->
+                <div class="grid lg:grid-cols-12 gap-12 items-center pt-8 border-t border-gray-100">
+                    <div class="lg:col-span-5 space-y-6 text-right ltr:text-left">
+                        <h3 class="text-2xl font-extrabold text-brandDark">
+                            <span class="ar-text">الاعتمادات والتراخيص</span><span class="en-text">Accreditations &
+                                Licenses</span>
+                        </h3>
+                        <h4 class="text-lg font-bold text-brandRed">
+                            <span class="ar-text">التزام بالمتطلبات الرسمية ومعايير الجودة</span><span
+                                class="en-text">Commitment to Official Requirements & Quality</span>
+                        </h4>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            <span class="ar-text">تلتزم نفال بتوفير المتطلبات النظامية والفنية اللازمة لتنفيذ المشاريع،
+                                ودعم العملاء والمقاولين والاستشاريين بالمستندات المطلوبة للاعتمادات والمناقصات.</span>
+                            <span class="en-text">NAFAL is fully committed to deploying technical parameters aligned
+                                with Saudi Building Codes and civil safety standards, issuing verified
+                                certification.</span>
+                        </p>
+                        <div class="p-4 bg-brandLight rounded-xl border border-gray-150">
+                            <p class="text-xs text-brandNavy font-bold">
+                                <span class="ar-text">ملاحظة عامة:</span><span class="en-text">Official Status:</span>
+                            </p>
+                            <p class="text-xs text-gray-500 mt-1">
+                                <span class="ar-text">يتم إدراج الشهادات والتصنيفات الرسمية في الموقع بعد التحقق من
+                                    صحتها وتحديثها.</span>
+                                <span class="en-text">Formal corporate certifications and classifications are displayed
+                                    upon updated registration reviews.</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-7">
+                        <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1200&q=80"
+                            alt="Corporate Certifications" class="rounded-2xl shadow-xl w-full h-80 object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <main id="view-services" class="page-view">
+        <section class="pt-32 pb-20 bg-brandNavy text-white relative overflow-hidden">
+            <div class="absolute inset-0 bg-blueprint opacity-20"></div>
+            <div class="container mx-auto px-4 md:px-8 relative z-10 text-center">
+                <h1 class="text-3xl sm:text-5xl font-extrabold mb-4">
+                    <span class="ar-text">الخدمات والأنظمة الهندسية التفصيلية</span><span class="en-text">Technical
+                        Systems & Services</span>
+                </h1>
+                <p class="text-[#D6EBFF] text-sm sm:text-base max-w-2xl mx-auto">
+                    <span class="ar-text">شرح وافي ونطاقات عمل دقيقة لجميع أنشطة التكييف والأنظمة الكهروميكانيكية
+                        المتكاملة.</span>
+                    <span class="en-text">A comprehensive catalog detailing technical aspects and scope of work for all
+                        our HVAC and electromechanical activities.</span>
+                </p>
+            </div>
+        </section>
+
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4 md:px-8 grid lg:grid-cols-12 gap-8">
+                <!-- Side Panel of Services Tabs -->
+                <div class="lg:col-span-4 space-y-2">
+                    <div class="p-4 bg-brandDark text-white rounded-t-xl">
+                        <h4 class="font-bold text-sm tracking-widest uppercase text-center">
+                            <span class="ar-text">اختر النظام أو الخدمة</span><span class="en-text">Select
+                                System/Service</span>
+                        </h4>
+                    </div>
+                    <div class="border border-gray-200 rounded-b-xl overflow-hidden divide-y divide-gray-100"
+                        id="systems-tab-list">
+                        <!-- Filled dynamically by Javascript -->
+                    </div>
+                </div>
+
+                <!-- Main Service Detailed Presentation View -->
+                <div class="lg:col-span-8 border border-gray-100 rounded-2xl p-6 md:p-8 bg-brandLight shadow-inner"
+                    id="system-display-container">
+                    <div id="content-system-pane" class="space-y-6">
+                        <!-- Dynamic injection of detailed service values -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- VIEW 4: COOLING LOAD CALCULATOR (Strategic Value-Add Engine) -->
+    <main id="view-calculator" class="page-view">
+        <section class="pt-32 pb-20 bg-brandNavy text-white relative overflow-hidden">
+            <div class="absolute inset-0 bg-blueprint opacity-20"></div>
+            <div class="container mx-auto px-4 md:px-8 relative z-10 text-center">
+                <h1 class="text-3xl sm:text-5xl font-extrabold mb-4">
+                    <span class="ar-text">حاسبة الأحمال التقديرية الذكية</span><span class="en-text">Smart Cooling Load
+                        Estimator</span>
+                </h1>
+                <p class="text-[#D6EBFF] text-sm sm:text-base max-w-2xl mx-auto">
+                    <span class="ar-text">احسب الطن التبريدي التقريبي لمشروعك بناء على المساحة ونوع النشاط الاستثماري
+                        فوراً.</span>
+                    <span class="en-text">Calculate estimated cooling tonnage (TR) for your layout based on area usage
+                        profiles.</span>
+                </p>
+            </div>
+        </section>
+
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4 md:px-8 max-w-4xl">
+                <div
+                    class="bg-brandLight rounded-2xl border border-gray-200 p-8 shadow-lg grid md:grid-cols-2 gap-8 animate-fade-in">
+                    <!-- Calculator inputs -->
+                    <div class="space-y-4 text-right ltr:text-left">
+                        <h3
+                            class="font-extrabold text-xl text-brandDark border-b border-gray-200 pb-3 flex items-center gap-2">
+                            <i data-lucide="settings-2" class="text-brandRed"></i>
+                            <span class="ar-text">المدخلات الأساسية</span><span class="en-text">Parameters</span>
+                        </h3>
+                        <div>
+                            <label class="block text-xs font-bold text-brandDark mb-2">
+                                <span class="ar-text">المساحة الكلية المراد تبريدها (متر مربع) *</span>
+                                <span class="en-text">Total Target Area (sq.m) *</span>
+                            </label>
+                            <input type="number" id="calc-area" class="nefal-input font-mono" value="150" min="10"
+                                oninput="calculateEstimates()">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-brandDark mb-2">
+                                <span class="ar-text">تصنيف استخدام المبنى والارتفاع *</span>
+                                <span class="en-text">Building / Application Profile *</span>
+                            </label>
+                            <select id="calc-factor" class="nefal-input" onchange="calculateEstimates()">
+                                <option value="120" selected>فيلا سكنية / مجلس — Residential (1 TR / 12 sqm)</option>
+                                <option value="100">مكاتب إدارية — Commercial Offices (1 TR / 10 sqm)</option>
+                                <option value="80">معارض ومحلات تجارية — Retails / Showrooms (1 TR / 8 sqm)</option>
+                                <option value="70">صالات مناسبات ومطاعم — High Density / Restaurants (1 TR / 7 sqm)
+                                </option>
+                                <option value="140">مستودعات معزولة — Standard Warehouses (1 TR / 14 sqm)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Live Calculations Output -->
+                    <div
+                        class="bg-brandNavy text-white rounded-xl p-8 flex flex-col justify-between shadow-inner relative overflow-hidden text-right ltr:text-left">
+                        <div class="absolute inset-0 bg-blueprint opacity-10"></div>
+                        <div class="relative z-10 space-y-6">
+                            <h4 class="font-bold text-sm tracking-wider uppercase text-brandCyan">
+                                <span class="ar-text">النتائج التقديرية</span><span class="en-text">Calculated
+                                    Estimations</span>
+                            </h4>
+
+                            <div>
+                                <span class="text-xs text-accentBlue block mb-1">
+                                    <span class="ar-text">الأحمال المطلوبة بالطن التبريدي (TR)</span><span
+                                        class="en-text">Required Tonnage (Tons of Refrigeration)</span>
+                                </span>
+                                <div class="flex items-baseline gap-2">
+                                    <span class="text-4xl sm:text-5xl font-black text-white font-mono"
+                                        id="calc-out-ton">12.5</span>
+                                    <span class="text-lg font-bold text-brandCyan font-mono">TR</span>
+                                </div>
+                            </div>
+
+                            <div class="border-t border-white/10 pt-4 space-y-2">
+                                <p class="text-xs text-accentBlue">
+                                    <span class="ar-text">النظام المقترح والملائم للمساحة:</span>
+                                    <span class="en-text">Recommended HVAC System Topology:</span>
+                                </p>
+                                <p class="font-extrabold text-sm text-white" id="calc-out-sys">
+                                    <span class="ar-text">تكييف مخفي كونسيلد</span>
+                                    <span class="en-text">Concealed Ducted AC System</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <a href="#quote"
+                            class="mt-6 w-full text-center bg-brandRed hover:bg-red-800 text-white py-3.5 rounded-lg font-bold text-sm transition-all shadow-lg block relative z-10">
+                            <span class="ar-text">تقديم المخطط للمراجعة الهندسية</span><span class="en-text">Verify with
+                                Engineering Review</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <main id="view-projects" class="page-view">
+        <section class="pt-32 pb-20 bg-brandNavy text-white relative overflow-hidden">
+            <div class="absolute inset-0 bg-blueprint opacity-20"></div>
+            <div class="container mx-auto px-4 md:px-8 relative z-10 text-center">
+                <h1 class="text-3xl sm:text-5xl font-extrabold mb-4">
+                    <span class="ar-text">مشاريعنا</span><span class="en-text">NAFAL Projects Portfolio</span>
+                </h1>
+                <p class="text-[#D6EBFF] text-sm sm:text-base max-w-2xl mx-auto">
+                    <span class="ar-text">نأمل في نفال بتنفيذ مشاريع متنوعة في قطاعات سكنية وتجارية وصناعية وحكومية،
+                        شملت أنظمة تكييف مركزية، وأنظمة تدفق الفريون المتغير، وأنظمة مياه مبردة، وأعمال دكت، وتهوية،
+                        وكهروميكانيك متكامل.</span>
+                    <span class="en-text">We take pride in executing diverse projects across residential, commercial,
+                        industrial, and government sectors, covering central AC, VRF, chilled water, ductwork,
+                        ventilation, and fully integrated MEP structures.</span>
+                </p>
+            </div>
+        </section>
+
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4 md:px-8">
+                <!-- Filters matching Sectors -->
+                <div class="flex justify-center flex-wrap gap-2 mb-12 max-w-5xl mx-auto" id="project-filters">
+                    <!-- Loaded dynamically via Javascript -->
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto" id="projects-grid-container">
+                    <!-- Project items rendered dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-brandLight border-t border-b border-gray-150">
+            <div class="container mx-auto px-4 md:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h2 class="text-3xl font-extrabold text-brandDark mb-3">
+                        <span class="ar-text">معرض الأعمال الميدانية</span><span class="en-text">Field Installations
+                            Gallery</span>
+                    </h2>
+                    <p class="text-sm text-gray-500">
+                        <span class="ar-text">نماذج من أعمال نفال في أنظمة التكييف والكهروميكانيك، تشمل التركيبات،
+                            الدكت، الوحدات، التهوية، الكهرباء، مكافحة الحريق، وغرف المضخات.</span>
+                        <span class="en-text">Samples of NAFAL's engineering in the field, covering AC assembly, ducts,
+                            outdoor units, extraction, electrical trays, firefighting, and booster stations.</span>
+                    </p>
+                </div>
+
+                <div class="flex justify-center flex-wrap gap-2 mb-8" id="gallery-filters">
+                    <!-- Filled dynamically -->
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 max-w-6xl mx-auto"
+                    id="field-gallery-grid">
+                    <!-- Photo items rendered dynamically -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <main id="view-comparison" class="page-view">
+        <section class="pt-32 pb-20 bg-brandNavy text-white relative overflow-hidden">
+            <div class="absolute inset-0 bg-blueprint opacity-20"></div>
+            <div class="container mx-auto px-4 md:px-8 relative z-10 text-center">
+                <h1 class="text-3xl sm:text-5xl font-extrabold mb-4">
+                    <span class="ar-text">مقارنة أنظمة التكييف</span><span class="en-text">HVAC Systems
+                        Comparison</span>
+                </h1>
+                <p class="text-[#D6EBFF] text-sm sm:text-base max-w-2xl mx-auto">
+                    <span class="ar-text">دليل مبسط يساعدك على فهم الفروقات الأساسية بين أنظمة التكييف المختلفة، مثل
+                        التكييف المخفي، وأنظمة تدفق الفريون المتغير، والباكج، وأنظمة المياه المبردة، والتكييف الصحراوي
+                        لتسهيل اختيار الحل التبريدي الأمثل لمنشأتك.</span>
+                    <span class="en-text">A simple guide helping you understand key parameters and differences between
+                        major HVAC topologies to select your system.</span>
+                </p>
+            </div>
+        </section>
+
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-4 md:px-8 max-w-5xl">
+                <div
+                    class="p-6 bg-yellow-50 text-yellow-800 rounded-xl mb-6 text-center text-xs md:text-sm font-semibold border border-yellow-200">
+                    <span class="ar-text">هذه المقارنة استرشادية، ولا تغني عن الدراسة الهندسية للمشروع.</span>
+                    <span class="en-text">Disclaimer: This comparative model is indicative and does not replace a
+                        detailed engineering layout calculation for heat load simulation.</span>
+                </div>
+
+                <div
+                    class="p-4 bg-brandNavy/5 border border-brandNavy/15 rounded-xl mb-12 text-center text-xs md:text-sm font-semibold">
+                    <span class="ar-text">اختر نوع مشروعك لمعرفة الأنظمة الأقرب لاحتياجك.</span>
+                    <span class="en-text">Choose your project type to evaluate highly customized, balanced HVAC
+                        layouts.</span>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="comparison-cards-container">
+                    <!-- Populated dynamically with 5 systems -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <main id="view-blog" class="page-view">
+        <section class="pt-32 pb-20 bg-brandNavy text-white relative overflow-hidden">
+            <div class="absolute inset-0 bg-blueprint opacity-20"></div>
+            <div class="container mx-auto px-4 md:px-8 relative z-10 text-center">
+                <h1 class="text-3xl sm:text-5xl font-extrabold mb-4">
+                    <span class="ar-text">المقالات الهندسية</span><span class="en-text">Engineering Articles</span>
+                </h1>
+                <p class="text-[#D6EBFF] text-sm sm:text-base max-w-2xl mx-auto">
+                    <span class="ar-text">محتوى معرفي مبسط من نفال يشرح أنظمة التكييف والكهروميكانيك، ويساعد الملاك
+                        والمطورين والشركات والمقاولين على فهم الخيارات الفنية قبل بدء المشروع.</span>
+                    <span class="en-text">Bilingual educational contents and tutorials designed to support contractors,
+                        clients, and developers prior to building stage.</span>
+                </p>
+            </div>
+        </section>
+
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-4 md:px-8 max-w-5xl">
+                <div class="grid gap-8 md:grid-cols-2" id="blog-grid-container">
+                    <!-- Populated dynamically with 10 topics -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- VIEW: POST SUB-VIEW (Single post display) -->
+    <main id="view-post" class="page-view">
+        <section class="pt-32 pb-16 bg-brandNavy text-white relative overflow-hidden">
+            <div class="absolute inset-0 bg-blueprint opacity-20"></div>
+            <div class="container mx-auto px-4 md:px-8 relative z-10 max-w-3xl">
+                <button onclick="navigateTo('#blog')"
+                    class="mb-6 inline-flex items-center gap-2 text-brandCyan hover:text-white font-bold text-xs transition-colors">
+                    <i data-lucide="arrow-right" class="w-4 h-4 rtl:block hidden"></i>
+                    <i data-lucide="arrow-left" class="w-4 h-4 ltr:block hidden"></i>
+                    <span class="ar-text">العودة لكافة المقالات الهندسية</span><span class="en-text">Back to all
+                        Articles</span>
+                </button>
+                <div id="post-header-data"></div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-4 md:px-8 max-w-3xl">
+                <article class="prose prose-lg max-w-none text-gray-700 leading-relaxed font-sans"
+                    id="post-body-content">
+                    <!-- Injected dynamically -->
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <main id="view-quote" class="page-view">
+        <section class="pt-32 pb-20 bg-brandNavy text-white relative overflow-hidden">
+            <div class="absolute inset-0 bg-blueprint opacity-20"></div>
+            <div class="container mx-auto px-4 md:px-8 relative z-10 text-center">
+                <h1 class="text-3xl sm:text-5xl font-extrabold mb-4">
+                    <span class="ar-text">اطلب عرض سعر لمشروعك</span><span class="en-text">Request Quote</span>
+                </h1>
+                <p class="text-brandCyan font-bold tracking-wider text-xs sm:text-sm">
+                    <span class="ar-text">أرسل بيانات المشروع والمخططات المتوفرة إن وجدت، وسيقوم فريق نفال بمراجعة الطلب
+                        والتواصل معك لتحديد المتطلبات الفنية والخطوات التالية.</span>
+                    <span class="en-text">Fill in details and attach blueprints if available. Our engineers will reply
+                        within 24 hours.</span>
+                </p>
+            </div>
+        </section>
+
+        <section class="py-20 bg-brandLight">
+            <div class="container mx-auto px-4 md:px-8 max-w-3xl">
+                <div class="bg-white p-8 md:p-12 rounded-2xl shadow-xl border border-gray-100">
+                    <form id="nefal-lead-form" onsubmit="handleQuoteSubmit(event)">
+                        <div class="grid md:grid-cols-2 gap-6 mb-6 text-right ltr:text-left">
+                            <!-- Name / Company Name -->
+                            <div class="col-span-2">
+                                <label class="block text-xs font-bold text-brandDark mb-2">
+                                    <span class="ar-text">الاسم / اسم الشركة *</span><span class="en-text">Full Name /
+                                        Company Name *</span>
+                                </label>
+                                <input type="text" required class="nefal-input"
+                                    placeholder="م. أحمد الحربي / شركة التطوير">
+                            </div>
+
+                            <!-- Mobile -->
+                            <div>
+                                <label class="block text-xs font-bold text-brandDark mb-2">
+                                    <span class="ar-text">رقم الجوال *</span><span class="en-text">Mobile Number
+                                        *</span>
+                                </label>
+                                <input type="tel" required class="nefal-input text-left" dir="ltr"
+                                    placeholder="05XXXXXXXX">
+                            </div>
+
+                            <!-- Project Location City -->
+                            <div>
+                                <label class="block text-xs font-bold text-brandDark mb-2">
+                                    <span class="ar-text">المدينة / موقع المشروع *</span><span class="en-text">City /
+                                        Project Location *</span>
+                                </label>
+                                <input type="text" required class="nefal-input" placeholder="الرياض، الخبر، الخ">
+                            </div>
+
+                            <!-- Project Type Selection -->
+                            <div>
+                                <label class="block text-xs font-bold text-brandDark mb-2">
+                                    <span class="ar-text">نوع المشروع *</span><span class="en-text">Project Type
+                                        *</span>
+                                </label>
+                                <select required class="nefal-input" id="quote-project-type">
+                                    <option value=""><span class="ar-text">اختر نوع المشروع...</span><span
+                                            class="en-text">Select...</span></option>
+                                    <option value="villa">فيلا / قصر</option>
+                                    <option value="residential">مبنى سكني</option>
+                                    <option value="commercial">مبنى تجاري</option>
+                                    <option value="offices">مبنى إداري / مكاتب</option>
+                                    <option value="school">مدرسة / منشأة تعليمية</option>
+                                    <option value="restaurant">مطعم / كافيه</option>
+                                    <option value="hotel">فندق / ضيافة</option>
+                                    <option value="resort">منتجع سياحي</option>
+                                    <option value="factory">مصنع / مستودع</option>
+                                    <option value="gym">نادي / منشأة رياضية</option>
+                                    <option value="mosque">مسجد</option>
+                                    <option value="gov">مشروع حكومي</option>
+                                    <option value="other">أخرى</option>
+                                </select>
+                            </div>
+
+                            <!-- System Required Selection -->
+                            <div>
+                                <label class="block text-xs font-bold text-brandDark mb-2">
+                                    <span class="ar-text">النظام المطلوب *</span><span class="en-text">Required System
+                                        *</span>
+                                </label>
+                                <select required class="nefal-input" id="quote-system-type">
+                                    <option value=""><span class="ar-text">اختر النظام...</span><span
+                                            class="en-text">Select...</span></option>
+                                    <option value="mep">أعمال كهروميكانيكية</option>
+                                    <option value="chilled">أنظمة المياه المبردة</option>
+                                    <option value="vrf">أنظمة تدفق الفريون المتغير</option>
+                                    <option value="concealed">تكييف مخفي</option>
+                                    <option value="package">باكج</option>
+                                    <option value="ventilation">تهوية وفريش إير</option>
+                                    <option value="desert">تكييف صحراوي</option>
+                                    <option value="other">أخرى</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- File upload (Optional) -->
+                        <div class="mb-6 text-right ltr:text-left">
+                            <label class="block text-xs font-bold text-brandDark mb-2">
+                                <span class="ar-text">رفع الملفات (مخططات المشروع) — اختياري</span><span
+                                    class="en-text">Upload Blueprints (Optional)</span>
+                            </label>
+                            <div class="border-2 border-dashed border-gray-200 rounded-xl p-6 text-center bg-brandLight hover:border-brandRed transition-colors cursor-pointer"
+                                onclick="triggerFileUpload()">
+                                <i data-lucide="cloud-upload" class="w-10 h-10 text-gray-400 mx-auto mb-2"></i>
+                                <p class="text-xs text-brandDark font-semibold">
+                                    <span class="ar-text">انقر لتحديد الملفات أو اسحبها هنا</span><span
+                                        class="en-text">Click to choose blueprints layout</span>
+                                </p>
+                                <input type="file" id="quote-file-picker" class="hidden"
+                                    onchange="handleFileSelected(event)">
+                                <p id="file-selection-name" class="text-xs text-brandCyan mt-2 font-bold hidden"></p>
+                            </div>
+                        </div>
+
+                        <!-- Notes -->
+                        <div class="mb-8 text-right ltr:text-left">
+                            <label class="block text-xs font-bold text-brandDark mb-2">
+                                <span class="ar-text">ملاحظات إضافية</span><span class="en-text">Additional Notes</span>
+                            </label>
+                            <textarea rows="4" class="nefal-input resize-none"
+                                placeholder="أي تفاصيل أو متطلبات خاصة بالمنشأة..."></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full bg-brandRed hover:bg-red-800 text-white py-4 rounded-lg font-bold text-lg transition-all shadow-lg flex items-center justify-center gap-2">
+                            <span class="ar-text">إرسال طلب عرض سعر</span><span class="en-text">Submit Request</span>
+                            <i data-lucide="send" class="w-5 h-5"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-brandDark text-[#F5F5F5] pt-20 pb-10 border-t-4 border-brandRed">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16 text-right ltr:text-left">
+
+                <!-- Col 1: About Corporate -->
+                <div>
+                    <div class="mb-6 bg-white/5 p-3 rounded-lg inline-block">
+                        <img src="https://iili.io/CJqVnse.md.png" alt="Nefal Logo" class="h-10 w-auto">
+                    </div>
+                    <p class="text-xs md:text-sm leading-relaxed text-gray-400">
+                        <span class="ar-text">نفال شركة سعودية متخصصة في تنفيذ أنظمة التكييف والأنظمة الكهروميكانيكية
+                            للمشاريع السكنية والتجارية والصناعية والحكومية، بخبرة تمتد منذ عام 1993م.</span>
+                        <span class="en-text">NAFAL is a specialized Saudi company executing HVAC and electromechanical
+                            systems for residential, commercial, industrial, and governmental projects, with experience
+                            dating back to 1993.</span>
+                    </p>
+                </div>
+
+                <!-- Col 2: Services -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-6">
+                        <span class="ar-text">الأنظمة والخدمات</span><span class="en-text">Systems & Services</span>
+                    </h4>
+                    <ul class="space-y-3 text-xs md:text-sm text-gray-400">
+                        <li><a href="#services?sys=chilled" class="hover:text-brandRed transition-colors"><span
+                                    class="ar-text">أنظمة المياه المبردة</span><span class="en-text">Chilled
+                                    Water</span></a></li>
+                        <li><a href="#services?sys=vrf" class="hover:text-brandRed transition-colors"><span
+                                    class="ar-text">أنظمة تدفق الفريون المتغير</span><span class="en-text">VRV / VRV
+                                    Systems</span></a></li>
+                        <li><a href="#services?sys=concealed" class="hover:text-brandRed transition-colors"><span
+                                    class="ar-text">التكييف المخفي</span><span class="en-text">Concealed AC</span></a>
+                        </li>
+                        <li><a href="#services?sys=package" class="hover:text-brandRed transition-colors"><span
+                                    class="ar-text">التكييف المركزي</span><span class="en-text">Central
+                                    Package</span></a></li>
+                        <li><a href="#services?sys=desert" class="hover:text-brandRed transition-colors"><span
+                                    class="ar-text">أنظمة التكييف الصحراوي</span><span class="en-text">Desert
+                                    Cooling</span></a></li>
+                        <li><a href="#services?sys=duct" class="hover:text-brandRed transition-colors"><span
+                                    class="ar-text">مجاري الهواء والدكت</span><span class="en-text">Duct &
+                                    Ventilation</span></a></li>
+                        <li><a href="#services?sys=ventilation" class="hover:text-brandRed transition-colors"><span
+                                    class="ar-text">التهوية والفريش إير</span><span class="en-text">Ventilation & Fresh
+                                    Air</span></a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: MEP -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-6">
+                        <span class="ar-text">الأعمال الكهروميكانيكية</span><span class="en-text">MEP & O&M</span>
+                    </h4>
+                    <ul class="space-y-3 text-xs md:text-sm text-gray-400">
+                        <li><a href="#services?sys=electrical" class="hover:text-brandRed transition-colors"><span
+                                    class="ar-text">الأعمال الكهربائية</span><span class="en-text">Electrical
+                                    Works</span></a></li>
+                        <li><a href="#services?sys=fire" class="hover:text-brandRed transition-colors"><span
+                                    class="ar-text">أنظمة مكافحة الحريق</span><span class="en-text">Fire
+                                    Fighting</span></a></li>
+                        <li><a href="#services?sys=plumbing" class="hover:text-brandRed transition-colors"><span
+                                    class="ar-text">الأعمال الصحية والسباكة</span><span class="en-text">Plumbing &
+                                    Drainage</span></a></li>
+                        <li><a href="#services?sys=maintenance" class="hover:text-brandRed transition-colors"><span
+                                    class="ar-text">الصيانة والتشغيل</span><span class="en-text">O&M
+                                    Operations</span></a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Stacked Contact Info -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-6">
+                        <span class="ar-text">تواصل معنا</span><span class="en-text">Contact Us</span>
+                    </h4>
+                    <ul class="space-y-4 text-xs md:text-sm text-gray-400">
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="map-pin" class="text-brandRed shrink-0 w-5 h-5 mt-0.5"></i>
+                            <div>
+                                <span class="ar-text block">الإدارة الرئيسية: الرياض، حي الصحافة</span>
+                                <span class="en-text block">HQ: Riyadh, As Sahafah</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="phone" class="text-brandRed shrink-0 w-5 h-5 mt-0.5"></i>
+                            <div>
+                                <span class="ar-text block">الرقم الموحد: <span class="font-sans"
+                                        dir="ltr">920011062</span></span>
+                                <span class="en-text block">Unified Number: <span class="font-sans"
+                                        dir="ltr">920011062</span></span>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="message-square" class="text-brandRed shrink-0 w-5 h-5 mt-0.5"></i>
+                            <div>
+                                <span class="ar-text block">واتساب المبيعات: <span class="font-sans"
+                                        dir="ltr">0509815516</span></span>
+                                <span class="en-text block">WhatsApp Sales: <span class="font-sans"
+                                        dir="ltr">0509815516</span></span>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="mail" class="text-brandRed shrink-0 w-5 h-5 mt-0.5"></i>
+                            <div class="overflow-hidden">
+                                <span class="ar-text block">البريد الإلكتروني: <span
+                                        class="font-sans break-all">sales@nefal-ac.com</span></span>
+                                <span class="en-text block">Email: <span
+                                        class="font-sans break-all">sales@nefal-ac.com</span></span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+            <div
+                class="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+                <p>
+                    <span class="ar-text">© 2026 شركة نفال للتكييف والأنظمة الكهروميكانيكية. جميع الحقوق محفوظة.</span>
+                    <span class="en-text">© 2026 NAFAL Electromechanical. All rights reserved.</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="fixed bottom-6 right-6 flex flex-col gap-3 z-50">
+        <a href="https://wa.me/966509815516" target="_blank" rel="noopener noreferrer"
+            class="bg-[#25D366] text-white p-3.5 rounded-full shadow-lg hover:bg-green-600 transition-all flex items-center justify-center group relative hover:scale-110 active:scale-95">
+            <i data-lucide="message-square" class="w-6 h-6"></i>
+            <span
+                class="absolute right-full mr-3 bg-brandDark text-white text-xs px-2.5 py-1 rounded shadow opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+                <span class="ar-text">واتساب المبيعات</span><span class="en-text">WhatsApp Sales Direct</span>
+            </span>
+        </a>
+        <a href="https://wa.me/966539207180" target="_blank" rel="noopener noreferrer"
+            class="bg-brandCyan text-white p-3.5 rounded-full shadow-lg hover:bg-blue-600 transition-all flex items-center justify-center group relative hover:scale-110 active:scale-95">
+            <i data-lucide="wrench" class="w-6 h-6"></i>
+            <span
+                class="absolute right-full mr-3 bg-brandDark text-white text-xs px-2.5 py-1 rounded shadow opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+                <span class="ar-text">واتساب قسم الصيانة</span><span class="en-text">WhatsApp Maintenance</span>
+            </span>
+        </a>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="success-modal"
+        class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-brandDark/75 backdrop-blur-sm transition-all">
+        <div
+            class="bg-white rounded-2xl p-8 max-w-md w-full shadow-2xl border border-gray-100 text-center transform scale-95 transition-transform duration-300 flex flex-col items-center">
+            <div
+                class="w-16 h-16 bg-green-50 text-green-500 rounded-full flex items-center justify-center mb-6 border border-green-200">
+                <i data-lucide="check-circle" class="w-10 h-10"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-brandDark mb-3">
+                <span class="ar-text">تم استلام طلبك بنجاح.</span>
+                <span class="en-text">Request Submitted Successfully.</span>
+            </h3>
+            <p class="text-sm text-gray-500 leading-relaxed mb-6">
+                <span class="ar-text">شكرًا لتواصلكم مع نفال. سيقوم فريقنا بمراجعة بيانات المشروع والتواصل معكم لتوضيح
+                    المتطلبات الفنية والخطوات التالية.</span>
+                <span class="en-text">Thank you for contacting NAFAL. Our engineering unit will review details and
+                    connect with you to plan next technical phases.</span>
+            </p>
+            <button onclick="closeSuccessModal()"
+                class="w-full bg-brandRed hover:bg-red-800 text-white py-3 rounded-lg font-bold transition-all shadow-lg">
+                <span class="ar-text">موافق</span><span class="en-text">Understood</span>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        let currentLang = 'ar';
+        let currentProjectCategory = 'all';
+        let currentGalleryCategory = 'all';
+
+        // 11 Ordered Sectors Database (Clean Ar / En texts)
+        const sectorsData = [
+            { id: 1, arTitle: "الفلل والقصور", enTitle: "Villas & Private Palaces", arDesc: "أنظمة تكييف وتهوية تراعي التصميم الداخلي، توزيع الهواء، هدوء التشغيل، وسهولة التحكم في المساحات المختلفة.", enDesc: "Tailored AC distribution maintaining pristine interiors, acoustics and custom multi-space airflow panels." },
+            { id: 2, arTitle: "الأبراج والفنادق", enTitle: "Towers & Hospitality Buildings", arDesc: "أنظمة تكييف مركزية ومرنة تراعي راحة المستخدمين، التشغيل المستمر، التحكم بالمناطق، وسهولة الصيانة.", enDesc: "Integrated centralized multi-zone units built to handle persistent high-occupancy cycles safely." },
+            { id: 3, arTitle: "المجمعات التجارية", enTitle: "Commercial Plazas & Malls", arDesc: "حلول تكييف وتهوية للمساحات الكبيرة ومناطق الحركة العالية، مع مراعاة توزيع الهواء وكفاءة التشغيل وسهولة الصيانة.", enDesc: "Volumetric cooling layouts managing temperature dynamics across expansive malls and pathways." },
+            { id: 4, arTitle: "المدارس والمنشآت التعليمية", enTitle: "Schools & Educational Centers", arDesc: "أنظمة تكييف وتهوية تراعي كثافة الاستخدام داخل الفصول والقاعات، مع الاهتمام بجودة الهواء وراحة الطلاب والطاقم التعليمي.", enDesc: "Designed to supply excellent fresh air injection and temperature control inside high-density lecture rooms." },
+            { id: 5, arTitle: "المنتجعات السياحية", enTitle: "Touristic Resorts & Villages", arDesc: "حلول تكييف وتهوية تناسب الغرف والمرافق والخدمات، مع مراعاة الراحة، الهدوء، وكفاءة التشغيل.", enDesc: "Dynamic aesthetic systems optimized to support multiple services and private lounges silently." },
+            { id: 6, arTitle: "المطاعم والكافيهات", enTitle: "Restaurants & Cafés", arDesc: "حلول تجمع بين التكييف والتهوية وسحب الهواء، بما يحافظ على راحة العملاء وجودة الهواء داخل المكان.", enDesc: "High-level grease and heat extraction coupled with fresh makeup air units for guest comfort." },
+            { id: 7, arTitle: "المصانع والمستودعات", enTitle: "Factories & Warehouses", arDesc: "أنظمة تكييف وتهوية تتحمل طبيعة التشغيل الصناعي، وتراعي الحرارة، الرطوبة، التهوية، وسلامة بيئة العمل.", enDesc: "Industrial heavy-duty ventilation systems handling moisture, chemicals, dust, and continuous mechanical heat." },
+            { id: 8, arTitle: "الأندية والمنشآت الرياضية", enTitle: "Sports Clubs & Gyms", arDesc: "حلول تكييف وتهوية للمساحات الرياضية والقاعات والمرافق، مع مراعاة كثافة الاستخدام وتجديد الهواء.", enDesc: "High rate air exchange units keeping indoor arenas fresh and moisture balanced." },
+            { id: 9, arTitle: "المباني الإدارية والمكاتب", enTitle: "Administrative & Office Hubs", arDesc: "أنظمة تكييف وتهوية تناسب بيئات العمل، وتراعي الراحة، التحكم بالمناطق، وكفاءة التشغيل اليومية.", enDesc: "Centralized comfort grids with variable zone controls enhancing employee workspace productivity." },
+            { id: 10, arTitle: "المساجد والجوامع", enTitle: "Mosques & Prayer Halls", arDesc: "حلول تكييف وتهوية تناسب المساحات المفتوحة وكثافة الاستخدام، مع الاهتمام بسرعة التبريد وكفاءة التشغيل.", enDesc: "Rapid cooling delivery programs customized to meet periodic peak congregation demands silently." },
+            { id: 11, arTitle: "المشاريع الحكومية", enTitle: "Government & Civil Projects", arDesc: "تنفيذ أنظمة تكييف وكهروميكانيك وفق متطلبات المشروع والاعتمادات الفنية المطلوبة، مع الالتزام بجودة التنفيذ والتنسيق مع الجهات ذات العلاقة.", enDesc: "Meets rigid institutional guidelines, public procurement metrics, and Civil Defense parameters." }
+        ];
+
+        // 13 Ordered Systems & Services Database
+        const servicesDatabase = {
+            hvac: {
+                arTitle: "أنظمة التكييف والتهوية",
+                enTitle: "HVAC & Ventilation Systems",
+                arDesc: "تقدم نفال حلولًا متكاملة لأنظمة التكييف والتهوية، تشمل دراسة الأحمال، اختيار النظام المناسب، التوريد، التركيب، الاختبار، والتشغيل.",
+                enDesc: "NAFAL offers comprehensive HVAC layouts including computer load profiles, model planning, supply, installation, testing and commissioning.",
+                arScope: ["أنظمة المياه المبردة", "أنظمة تدفق الفريون المتغير", "التكييف المخفي", "الباكج", "التكييف الصحراوي", "مجاري الهواء", "الفريش إير والتهوية", "الاختبار والتشغيل"],
+                enScope: ["Chilled Water Networks", "VRF / VRV Multi-splits", "Concealed AC Arrays", "Packaged Systems", "Desert Cooling Scopes", "SMACNA Ducts", "Fresh Air Injection", "Balancing & Staging"],
+                arSuitable: ["الفلل والقصور", "المباني السكنية", "المباني التجارية", "الفنادق", "المطاعم والكافيهات", "المصانع والمستودعات", "المباني الحكومية"],
+                enSuitable: ["Private Villas", "Residential Blocks", "Commercial Centers", "Hotels", "Cafés & Food Zones", "Factories & Logistics", "Civil Complexes"],
+                isMaintenance: false
+            },
+            chilled: {
+                arTitle: "أنظمة المياه المبردة",
+                enTitle: "Chilled Water Central Systems",
+                arDesc: "تنفيذ أنظمة المياه المبردة للمشاريع المتوسطة والكبيرة التي تحتاج إلى حلول تكييف مركزية بكفاءة تشغيل عالية واعتمادية طويلة المدى.\nنظام تبريد مركزي يعتمد على تبريد المياه في محطة التشيلر ثم توزيعها عبر شبكة أنابيب إلى وحدات مناولة الهواء ووحدات الملف المروحي داخل المبنى، ليحقق كفاءة عالية، وتشغيلًا هادئًا، واستقرارًا مثاليًا للمشاريع الكبرى.\nفي نفال ننفّذ حلول الشيلرات بدءًا من التصميم والتوريد وحتى التركيب والاختبار والتشغيل، شاملاً التشيلرات والمضخات ووحدات مناولة الهواء والملفات المروحية وشبكات التوزيع—لضمان أعلى كفاءة واعتمادية تشغيلية طويلة المدى.",
+                enDesc: "Central chilled water designs using air or water cooled chillers to pump water to indoor units (AHUs/FCUs). High capacity, durability, and silent operation. We execute chillers, pumps, networks, AHUs, and balancing.",
+                arScope: ["وحدات التشيلر", "مضخات المياه المبردة", "شبكات الأنابيب", "العزل المائي والحراري", "وحدات مناولة الهواء", "وحدات الملف المروحي", "أعمال الاختبار والتشغيل", "توازن تدفق المياه حسب متطلبات المشروع"],
+                enScope: ["Chiller Machineries", "Water Circulation Pumps", "Piping Networks", "Armaflex Insulation", "Air Handling Units", "Fan Coil Units", "Water Flow Balancing", "Operational Commissioning"],
+                arSuitable: ["الأبراج", "الفنادق", "المولات", "المجمعات التجارية", "المباني الحكومية", "المستشفيات", "المشاريع الكبيرة متعددة الاستخدامات"],
+                enSuitable: ["Towers", "Hotels", "Shopping Malls", "Commercial Hubs", "Governmental Parks", "Hospitals", "Mega Projects"],
+                isMaintenance: false
+            },
+            vrf: {
+                arTitle: "أنظمة تدفق الفريون المتغير",
+                enTitle: "VRF / VRV Smart Inverter Systems",
+                arDesc: "حلول تكييف مرنة وفعالة للمباني متعددة المناطق، تتيح التحكم المستقل في المساحات المختلفة وتناسب المشاريع التي تحتاج إلى كفاءة تشغيل ومرونة في التصميم.\nنظام تكييف يعتمد على تدفق متغير لغاز التبريد، يتيح التحكم المستقل في كل منطقة داخل المبنى، مما يوفر مرونة عالية في التشغيل وكفاءة ملحوظة في استهلاك الطاقة.\nفي نفال، ننفّذ أنظمة تدفق الفريون المتغير بشكل متكامل، بدءًا من التصميم والتوريد وحتى التركيب والاختبار والتشغيل، شاملاً جميع مكونات النظام، لتقديم تحكم دقيق وأداء مستقر وكفاءة تشغيلية عالية في المشاريع الحديثة.",
+                enDesc: "Variable Refrigerant Flow (VRF) matches cooling to specific spaces with smart inverter compressors, reducing electricity bills. NAFAL drafts, installs, and tests multi-split setups.",
+                arScope: ["الوحدات الخارجية", "الوحدات الداخلية", "تمديدات النحاس", "العزل", "توصيلات التحكم", "اختبارات الضغط", "اختبارات التسريب", "التشغيل حسب متطلبات الشركة المصنعة"],
+                enScope: ["Outdoor VRF Condensers", "Indoor Decorative Units", "Copper Pipeline Runs", "Thermal Pipe Insulation", "Central Control Connections", "High Nitrogen Pressure Tests", "Leak Detection", "Manufacturer Guided Setup"],
+                arSuitable: ["الفنادق", "المباني الإدارية", "الفلل والقصور", "المباني السكنية", "المدارس", "المطاعم والكافيهات", "المجمعات التجارية"],
+                enSuitable: ["Hotels", "Office Complexes", "Private Mansions", "Apartments", "Schools", "Fine Dining Areas", "Commercial Parks"],
+                isMaintenance: false
+            },
+            concealed: {
+                arTitle: "التكييف المخفي",
+                enTitle: "Concealed Ducted Systems",
+                arDesc: "تنفيذ أنظمة التكييف المخفي للمشاريع التي تحتاج إلى توزيع هواء مريح مع الحفاظ على الشكل الداخلي والتصميم المعماري.\nنظام تكييف مخفي يعتمد على وحدات داخلية متصلة بشبكة مجاري هواء، يتيح توزيع الهواء بشكل متوازن مع الحفاظ على الشكل المعماري الداخلي بدون ظهور الوحدات.\nفي نفال، ننفّذ أنظمة التكييف المخفي بشكل متكامل، بدءًا من التصميم والتوريد وحتى التركيب والاختبار والتشغيل، مع تنفيذ دقيق لمجاري الهواء، لتحقيق توزيع هواء متوازن وتشطيب معماري راقٍ يناسب المشاريع الفندقية والسكنية والمكتبية الفاخرة.",
+                enDesc: "Quiet, comfortable cooling hidden entirely in false ceilings. Evaporators couple to SMACNA ducts delivering gentle drafts via linear slot diffusers without spoiling interior decorations.",
+                arScope: ["الوحدات الداخلية المخفية", "الوحدات الخارجية", "تمديدات النحاس", "العزل", "مجاري الهواء", "مخارج توزيع الهواء", "فتحات الصيانة", "اختبار التشغيل"],
+                enScope: ["Concealed Indoor Evaporators", "Outdoor Compressors", "Refrigerant Copper Runs", "Foam Insulation", "GI Ducts", "Linear Slot Grilles", "Access Hatches", "Pressure Balancing"],
+                arSuitable: ["الفلل والقصور", "الشقق السكنية", "المكاتب", "الغرف الفندقية", "المطاعم والكافيهات", "المجالس والمساحات الخاصة"],
+                enSuitable: ["Mansions", "Luxury Apartments", "Offices", "Hotel Guest Rooms", "Cafés", "Villas Salons"],
+                isMaintenance: false
+            },
+            package: {
+                arTitle: "التكييف المركزي الباكج",
+                enTitle: "Rooftop Central Package Units",
+                arDesc: "حلول تكييف مركزية عملية للمساحات التجارية والمباني التي تحتاج إلى وحدات قوية وسهلة الصيانة، مع توزيع الهواء عبر مجاري الهواء.\nحل تبريد مركزي عالي القدرة للمباني الكبيرة، يعتمد على وحدات تكييف مدمجة مع توزيع الهواء عبر وحدات مناولة الهواء أو شبكات مجاري الهواء، لتوفير توزيع هواء متوازن وأداء مستقر وفق تصميم هندسي مدروس.\nفي نفال، ننفّذ أنظمة التكييف المركزي بشكل متكامل، بدءًا من التصميم ومن ثم التوريد والتركيب وحتى تنفيذ مجاري الهواء وأنظمة التحكم والاختبار والتشغيل، لضمان توافق النظام مع متطلبات المشروع وكفاءة تشغيلية موثوقة.",
+                enDesc: "Self-contained heavy industrial rooftop systems, ideal for open spaces. All mechanical elements remain outdoors on structural foundations, delivering cool air through primary shafts.",
+                arScope: ["توريد وتركيب وحدات الباكج", "قواعد الوحدات", "مجاري الهواء", "العزل", "مخارج الهواء", "التوصيلات الكهربائية", "اختبار التشغيل", "ضبط توزيع الهواء"],
+                enScope: ["Package Machineries", "Rooftop Concrete Plinths", "Air GI Ducts", "Insulation & Sealing", "Return & Supply Grilles", "Power Feed Cables", "Commissioning Checks", "Air Balance Sizing"],
+                arSuitable: ["المعارض", "المطاعم", "الصالات", "المساجد", "المستودعات", "المباني التجارية", "المرافق العامة"],
+                enSuitable: ["Showrooms", "Restaurants", "Event Halls", "Mosques", "Logistics Warehouses", "Commercial Blocks", "Public Projects"],
+                isMaintenance: false
+            },
+            desert: {
+                arTitle: "أنظمة التكييف الصحراوي",
+                enTitle: "Evaporative Desert Cooling",
+                arDesc: "تنفيذ أنظمة التكييف الصحراوي للمشاريع التي تحتاج إلى حلول تبريد وتهوية مناسبة للبيئات الجافة والمساحات التي تتطلب تجديد هواء مستمر.\nنظام تبريد يعتمد على التبخير متعدد المراحل باستخدام الهواء الخارجي، حيث يمر الهواء عبر وسائط تبريد مبللة على عدة مراحل لخفض درجة حرارته بكفاءة، مما يجعله حلاً اقتصاديًا وفعالًا للمساحات المفتوحة وشبه المفتوحة والمنشآت الصناعية.\nفي نفال، ننفّذ أنظمة التبريد الصحراوي متعدد المراحل بشكل متكامل، بدءًا من التصميم والتوريد وحتى التركيب والاختبار والتشغيل، شاملاً الوحدات وشبكات توزيع الهواء وأنظمة التحكم، لتحقيق تدفق هواء مستمر وكفاءة تشغيل مناسبة للبيئات ذات الأحمال الحرارية العالية.",
+                enDesc: "Eco-friendly, budget evaporative cooling solutions utilizing outdoor air, flowing through multi-stage cooling pads. Best for dry, open industrial landscapes requiring fresh air.",
+                arScope: ["الوحدات الصحراوية", "مجاري الهواء", "مخارج توزيع الهواء", "تمديدات المياه", "التوصيلات الكهربائية", "فلاتر الهواء", "اختبار التشغيل", "ضبط تدفق الهواء"],
+                enScope: ["Desert Cooling Units", "Galvanized Air Ducts", "Flow Registers", "Water Supply Inputs", "Electrical Cables", "Air Filter Screens", "Operational Staging", "Airflow Calibration"],
+                arSuitable: ["المصانع", "المستودعات", "الورش", "المطابخ المركزية", "المرافق الخدمية", "بعض المساحات التجارية حسب طبيعة الاستخدام"],
+                enSuitable: ["Industrial Factories", "Logistics Yards", "Workshops", "Central Kitchens", "Civil Facilities", "Commercial Open Yards"],
+                isMaintenance: false
+            },
+            duct: {
+                arTitle: "مجاري الهواء وتصنيع الدكت",
+                enTitle: "Ductwork Fabrication & Layouts",
+                arDesc: "تصنيع وتركيب مجاري الهواء وفق مقاسات ومواصفات المشروع، بما يدعم كفاءة توزيع الهواء وسهولة التشغيل والصيانة.",
+                enDesc: "Precision sheet metal profiling based on SMACNA standards. We design, isolate and fit rigid ducting runs ensuring uniform static pressures.",
+                arScope: ["تصنيع الدكت", "تركيب الدكت", "العزل", "مخارج الهواء", "دنابر التحكم بالهواء", "دنابر مقاومة الحريق حسب متطلبات المشروع", "الوصلات المرنة", "اختبار توزيع الهواء"],
+                enScope: ["Automated GI Fabrication", "Site Installation", "Fiberglass/Rockwool insulation", "Air Registers", "Volume Control Dampers", "UL Certified Fire Dampers", "Flexible Ducts", "Air Leakage Testing"],
+                arSuitable: ["أنظمة الباكج", "التكييف المخفي", "أنظمة مناولة الهواء", "الفريش إير", "أنظمة التهوية", "المطاعم والمطابخ", "المواقف وغرف الخدمات"],
+                enSuitable: ["Package Units", "Concealed AC", "Air Handlers", "Fresh Air Ducts", "Exhaust Installations", "Kitchens", "Carparks & Vaults"],
+                isMaintenance: false
+            },
+            ventilation: {
+                arTitle: "أنظمة التهوية والفريش إير",
+                enTitle: "Mechanical Ventilation & Fresh Air",
+                arDesc: "تنفيذ أنظمة التهوية وسحب الهواء وتجديد الهواء لتحسين جودة الهواء الداخلي وتلبية متطلبات التشغيل والسلامة داخل المباني.\nنقدّم حلول تهوية متكاملة تهدف إلى تحسين جودة الهواء الداخلي والالتزام بالمعايير، وتشمل أنظمة سحب وطرد الهواء وأنظمة الهواء النقي لمواقف السيارات والمطابخ وغرف الخدمات والمناطق الحرجة.\nفي نفال، ننفّذ أنظمة التهوية بشكل متكامل يشمل التوريد والتركيب والاختبار والتشغيل لمراوح السحب والطرد ووحدات الهواء النقي ووحدات معالجة الروائح واللوفرات ودنابر الحريق والدخان، بالإضافة إلى موازنة الهواء والتحقق من الأداء لتحقيق تدفق هواء فعال وأداء موثوق للنظام.",
+                enDesc: "Industrial-grade air extract and fresh air injection cycles ensuring carbon dioxide levels are minimized. Complete delivery of Ecology units, fire/smoke dampers, and exhaust fans.",
+                arScope: ["دكت الهواء النقي", "مراوح الطرد", "مراوح الأسطح", "مراوح سحب الهواء", "تهوية دورات المياه", "تهوية المطابخ", "تهوية المواقف", "غرف الخدمات", "اختبار تدفق الهواء"],
+                enScope: ["Air intake lines", "Extractor Fans", "Rooftop Extract Fans", "Inline Fans", "Restroom Vents", "Kitchen Hoods", "Carpark Jet Fans", "Utility rooms exhaust", "Flow Balancing Checks"],
+                arSuitable: ["المطاعم والكافيهات", "المطابخ", "المواقف", "دورات المياه", "الفنادق", "المجمعات التجارية", "المباني الإدارية", "المرافق العامة"],
+                enSuitable: ["Restaurants", "Industrial Kitchens", "Underground Parks", "Ablution blocks", "Hotels", "Malls", "Corporate spaces", "Civic halls"],
+                isMaintenance: false
+            },
+            electrical: {
+                arTitle: "الأعمال الكهربائية",
+                enTitle: "MEP: Electrical Power & Feeds",
+                arDesc: "تنفيذ الأعمال الكهربائية المرتبطة بالمشاريع وأنظمة التكييف والكهروميكانيك، بما يضمن تغذية المعدات وربط الأنظمة وفق متطلبات المشروع.\nتنفيذ شامل للأعمال الكهربائية يشمل اللوحات، الكوابل، شبكات توزيع القوى، أنظمة الإنارة، وأنظمة التحكم، وفق أعلى معايير السلامة والاعتمادية لضمان تغذية مستقرة لجميع مرافق المبنى.\nفي نفال، ننفّذ نطاق الكهرباء بتخطيط دقيق وتنفيذ منظم، مع ضبط جودة مستمر وتكامل مع أنظمة الكهروميكانيكا، لتحقيق أداء موثوق واستمرارية تشغيل في مختلف مراحل المشروع.",
+                enDesc: "Delivering structural safety feeds and switchgears. Main distribution boards, cabling, and connections matching SBC standard parameters for secure mechanical system performance.",
+                arScope: ["لوحات التوزيع", "تمديدات الكابلات", "مسارات الكابل تراي", "التغذية الكهربائية للمعدات", "توصيلات وحدات التكييف", "أعمال التأريض حسب النطاق", "التنسيق مع باقي الأنظمة الكهروميكانيكية"],
+                enScope: ["Distribution Boards (MDB/SDB)", "Power cables", "Cable Trays routing", "Equipment direct feeds", "AC unit links", "SBC grounding networks", "MEP System Integration"],
+                arSuitable: ["المشاريع السكنية", "المشاريع التجارية", "المباني الإدارية", "المصانع", "المستودعات", "المشاريع الحكومية", "مشاريع التكييف والكهروميكانيك"],
+                enSuitable: ["Villas & compounds", "Commercial blocks", "Offices", "Manufacturing", "Logistics", "Gov assets", "MEP specific projects"],
+                isMaintenance: false
+            },
+            fire: {
+                arTitle: "أنظمة مكافحة الحريق",
+                enTitle: "MEP: Fire Protection Systems",
+                arDesc: "تنفيذ أنظمة مكافحة الحريق والسلامة وفق متطلبات المشروع والاعتمادات المطلوبة، مع التنسيق الفني مع باقي الأعمال الكهروميكانيكية.\nأنظمة مكافحة حريق تشمل شبكات الإطفاء وأنظمة الرش الآلي وأنظمة الإنذار، مصممة للاستجابة السريعة وتقليل المخاطر داخل المباني.\nفي نفال، ننفّذ أنظمة مكافحة الحريق بشكل متكامل، بدءًا من التصميم والتوريد وحتى التركيب والاختبار والتشغيل، لضمان جاهزية الأنظمة وكفاءتها في حماية الأرواح والممتلكات وفق أعلى معايير.",
+                enDesc: "UL/FM certified fire sprinkler systems, fire piping networks, and pump controllers. Coordinated in full compliance with Saudi Civil Defense specifications.",
+                arScope: ["شبكات الرشاشات", "أنابيب مكافحة الحريق", "مضخات الحريق", "غرف المضخات", "محابس وشبكات التحكم", "التنسيق مع متطلبات الدفاع المدني حسب نطاق المشروع"],
+                enScope: ["Water Sprinklers", "Fire Carbon Piping", "Jockey/Diesel Pumps", "Water Booster Vaults", "Control Valves", "Civil Defense Inspections"],
+                arSuitable: ["المباني التجارية", "المباني السكنية", "المصانع", "المستودعات", "الفنادق", "المدارس", "المباني الحكومية", "المرافق العامة"],
+                enSuitable: ["Plazas", "Apartment blocks", "Industrial zones", "Logistics hubs", "Hotels", "Schools", "Gov spaces", "Civic halls"],
+                isMaintenance: false
+            },
+            plumbing: {
+                arTitle: "الأعمال الصحية والسباكة",
+                enTitle: "MEP: Plumbing & Sanitary Drainage",
+                arDesc: "تنفيذ الأعمال الصحية والسباكة للمشاريع السكنية والتجارية والصناعية، مع مراعاة جودة التمديدات وسهولة الصيانة بعد التسليم.\nتنفيذ شبكات السباكة والصحي بما يشمل خطوط التغذية والصرف والتركيبات الصحية وفق المخططات والمواصفات المعتمدة.\nفي نفال نُنفّذ أعمال الصحي بدقة تركيب عالية مع اختبارات الضغط وضبط الجودة والتوثيق، لضمان كفاءة تشغيل وعُمْر افتراضي أطول.",
+                enDesc: "PPR feed runs and PVC drainage layouts. Sump pump deployment, tank installations, and acoustic wastewater piping grids engineered to last.",
+                arScope: ["شبكات تغذية المياه", "شبكات الصرف", "غرف المضخات", "خطوط المياه", "التمديدات الصحية", "العزل المائي والحراري", "اختبار الشبكات", "التنسيق مع باقي الأعمال الكهروميكانيكية"],
+                enScope: ["Water lines (PPR)", "Sewer systems (PVC)", "Booster chambers", "Primary main lines", "Sanitary wares", "Membrane waterproofing", "Pressure testing", "MEP links"],
+                arSuitable: ["الفلل والقصور", "المباني السكنية", "المباني التجارية", "الفنادق", "المدارس", "المطاعم", "المصانع", "المشاريع الحكومية"],
+                enSuitable: ["Villas", "Apartments", "Commercials", "Hotels", "Schools", "Restaurants", "Plants", "Gov buildings"],
+                isMaintenance: false
+            },
+            design: {
+                arTitle: "التصميم والدراسة الهندسية",
+                enTitle: "MEP: Design & Thermal Sizing",
+                arDesc: "تساعد نفال عملاءها في دراسة المخططات واختيار النظام المناسب قبل التنفيذ، بما يقلل التعارضات ويحسن جودة التنفيذ داخل الموقع.",
+                enDesc: "Utilizing HAP computerized modeling to assess thermal parameters. We deliver clash-free coordinated Shop Drawings prior to concrete pours.",
+                arScope: ["مراجعة المخططات", "حساب الأحمال الحرارية", "اختيار النظام المناسب", "إعداد الرسومات التنفيذية", "تنسيق الأنظمة الكهروميكانيكية", "مراجعة المسارات", "تحديد نطاق العمل للتسعير"],
+                enScope: ["Blueprints Analysis", "HAP Sizing Studies", "Sizing Selection", "Shop Drawings", "Utility Coordination", "Pathways Reviews", "Cost estimation sheets"],
+                arSuitable: ["الملاك", "الشركات", "المقاولين", "المطورين", "المكاتب الاستشارية", "الجهات الحكومية", "المشاريع قبل التنفيذ أو أثناء التعديل"],
+                enSuitable: ["Owners", "Developers", "Contractors", "Consulting Offices", "Gov units", "Staged structures"],
+                isMaintenance: false
+            },
+            maintenance: {
+                arTitle: "التشغيل والصيانة",
+                enTitle: "O&M Center & Repair Services",
+                arDesc: "خدمات صيانة وتشغيل لأنظمة التكييف والكهروميكانيك تساعد على تحسين الأداء وتقليل الأعطال والحفاظ على استمرارية التشغيل.",
+                enDesc: "Preventive maintenance programs, mechanical tuning, filter washings, leak isolation, and direct emergency call-outs. Links directly to WhatsApp.",
+                arScope: ["الفحص الدوري", "متابعة الأداء", "تنظيف الوحدات", "اختبار التسريبات", "معالجة الأعطال", "ضبط التشغيل", "صيانة وحدات التكييف", "صيانة أنظمة التهوية", "متابعة أداء الأنظمة"],
+                enScope: ["Staged Inspections", "Load validation", "Coil cleaning", "Leak checks", "Component swaps", "Air balancing", "AC unit fixes", "Extract fans audit", "Performance logs"],
+                arSuitable: ["الفلل والقصور", "الشركات", "المباني التجارية", "المطاعم", "الفنادق", "المصانع", "المستودعات", "المباني الإدارية"],
+                enSuitable: ["Villas", "Corporate buildings", "Malls", "Food hubs", "Hotels", "Plants", "Logistics spaces", "Administrative buildings"],
+                isMaintenance: true
+            }
+        };
+
+        const projectsData = [
+            { id: 1, category: "villa", nameAr: "قصر حي حطين السكني", nameEn: "Luxury Mansion, Hitteen", cityAr: "الرياض", cityEn: "Riyadh", systemAr: "أنظمة تكييف مخفي متكاملة ومصنعة آلياً", systemEn: "Concealed AC integration", statusAr: "منفذ بالكامل", statusEn: "Completed", cap: "120 TR" },
+            { id: 2, category: "commercial", nameAr: "مجمع ريادة بلازا التجاري", nameEn: "Ryada Plaza", cityAr: "الخبر", cityEn: "Khobar", systemAr: "أنظمة تكييف مركزي باكج وتصميم دكت متكامل", systemEn: "Rooftop Package central arrays", statusAr: "منفذ بالكامل", statusEn: "Completed", cap: "450 TR" },
+            { id: 3, category: "offices", nameAr: "مجمع المكاتب الإدارية لشركة تطوير", nameEn: "Tatweer Admin Block", cityAr: "الرياض", cityEn: "Riyadh", systemAr: "نظام تدفق فريون متغير موفر للطاقة وشبكات تهوية ذكية", systemEn: "Energy-saving VRF configuration", statusAr: "جاري التنفيذ", statusEn: "In Progress", cap: "320 TR" },
+            { id: 4, category: "hotel", nameAr: "برج الضيافة الفندقي", nameEn: "Al Diyafa Hotel Tower", cityAr: "الخبر", cityEn: "Khobar", systemAr: "أنظمة مياه مبردة ومضخات غرف الخدمات", systemEn: "Chilled water plant network", statusAr: "جاري التسليم", statusEn: "Handover Stage", cap: "1500 TR" },
+            { id: 5, category: "mosque", nameAr: "جامع الشيخ سليمان الراجحي", nameEn: "Al Rajhi Grand Mosque", cityAr: "الرياض", cityEn: "Riyadh", systemAr: "تكييف مركزي باكج مع كاتم اهتزازات", systemEn: "Central Package HVAC", statusAr: "منفذ بالكامل", statusEn: "Completed", cap: "280 TR" },
+            { id: 6, category: "factory", nameAr: "مستودعات أرامكس اللوجستية", nameEn: "Aramex Distribution Hub", cityAr: "الرياض", cityEn: "Riyadh", systemAr: "أنظمة تكييف صحراوي متعدد المراحل ومجاري دكت ثقيلة", systemEn: "Evaporative Desert AC", statusAr: "منفذ بالكامل", statusEn: "Completed", cap: "180 TR" }
+        ];
+
+        const fieldGalleryData = [
+            { id: 1, type: "vrf", img: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=600&q=80", titleAr: "تركيب وفحص ضواغط نظام تدفق الفريون المتغير", titleEn: "VRF Outdoor Setup Checks" },
+            { id: 2, type: "package", img: "https://images.unsplash.com/photo-1504307651254-35680f356f58?auto=format&fit=crop&w=600&q=80", titleAr: "وحدات تكييف مركزي باكج على الأسطح", titleEn: "Rooftop Packaged Array" },
+            { id: 3, type: "chilled", img: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=600&q=80", titleAr: "أنابيب شبكة المياه المبردة", titleEn: "Chilled Water Pipe Lines" },
+            { id: 4, type: "concealed", img: "https://images.unsplash.com/photo-1599839619722-39751411ea63?auto=format&fit=crop&w=600&q=80", titleAr: "توزيع دكت التكييف المخفي الكونسيلد", titleEn: "Concealed AC Duct Assembly" },
+            { id: 5, type: "desert", img: "https://images.unsplash.com/photo-1504307651254-35680f356f58?auto=format&fit=crop&w=600&q=80", titleAr: "تجهيز تكييف صحراوي لمرافق صناعية", titleEn: "Desert Cooling Installation" },
+            { id: 6, type: "duct", img: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80", titleAr: "خطوط تصنيع دكت الصاج آلياً بمصنعنا", titleEn: "NAFAL Automated Duct Shears" },
+            { id: 7, type: "ventilation", img: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=600&q=80", titleAr: "مراوح طرد وسحب هواء عوادم المطابخ", titleEn: "Centrifugal Extraction Fans" },
+            { id: 8, type: "trays", img: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=600&q=80", titleAr: "مسارات كابل تراي الكهربية المغذية للمعدات", titleEn: "Heavy Cable Trays Routing" },
+            { id: 9, type: "insulation", img: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=600&q=80", titleAr: "أعمال عزل حراري ومائي للمواسير", titleEn: "Pipeline Thermal Insulation" },
+            { id: 10, type: "diffuser", img: "https://images.unsplash.com/photo-1599839619722-39751411ea63?auto=format&fit=crop&w=600&q=80", titleAr: "مخارج توزيع الهواء الجانبية والخطية", titleEn: "Air Outlet Diffusers Assembly" }
+        ];
+
+        // Static AC Comparison Systems Data
+        const comparisonDatabase = {
+            concealed: {
+                titleAr: "التكييف المخفي",
+                titleEn: "Concealed AC",
+                textAr: "مناسب للفلل، الشقق، المكاتب، والغرف الفندقية. يمتاز بالشكل المخفي والهدوء النسبي، ويحتاج إلى تصميم جيد لمسارات الدكت وفتحات الصيانة.",
+                textEn: "Perfect for villas, luxury flats, and private offices. Features silent operation but demands careful access hatch layouts and SMACNA standard seaming.",
+                score: "★★★☆☆"
+            },
+            vrf: {
+                titleAr: "تدفق الفريون المتغير",
+                titleEn: "VRF / VRV Systems",
+                textAr: "مناسب للمباني متعددة المناطق والغرف، ويتميز بالتحكم المستقل وكفاءة التشغيل، لكنه يحتاج إلى تنفيذ دقيق واختبارات ضغط وعزل عالية الجودة.",
+                textEn: "Tailored for multi-room zones. Individual climate controls and high electrical power efficiency. Requires skilled brazing and 550 PSI nitrogen hold testing.",
+                score: "★★★★★"
+            },
+            package: {
+                titleAr: "الباكج",
+                titleEn: "Packaged Rooftops",
+                textAr: "مناسب للمساحات التجارية وبعض المباني الكبيرة، ويتميز بسهولة الصيانة لوجود الوحدة غالبًا خارج المساحة الداخلية.",
+                textEn: "Best for commercial spots and open structures. Easy to maintain since the unit is located strictly on concrete roof plinths.",
+                score: "★★★☆☆"
+            },
+            chilled: {
+                titleAr: "أنظمة المياه المبردة",
+                titleEn: "Central Chilled Water Plant",
+                textAr: "مناسبة للمشاريع الكبيرة مثل الأبراج، الفنادق، المولات، والمباني الحكومية، وتتميز بكفاءة عالية وعمر تشغيلي طويل عند التصميم والتنفيذ الصحيح.",
+                textEn: "Best for commercial structures and towers. Delivers unmatched lifetime value exceeding 25 years with perfect hydraulic balancing.",
+                score: "★★★★☆"
+            },
+            desert: {
+                titleAr: "التكييف الصحراوي",
+                titleEn: "Evaporative Desert AC",
+                textAr: "مناسب لبعض المساحات الصناعية والخدمية والبيئات التي تحتاج إلى تهوية وتجديد هواء مستمر، ويتم تحديد ملاءمته حسب طبيعة المشروع وظروف التشغيل.",
+                textEn: "Best for open logistics factories or garages requiring constant high-volume fresh air circulation at fractional costs.",
+                score: "★★☆☆☆"
+            }
+        };
+
+        // 10 Proposed Engineering Articles
+        const blogDatabase = [
+            { id: 1, titleAr: "الفرق بين التكييف المخفي والتكييف المركزي", titleEn: "Concealed AC vs Central Package systems", date: "2026-06-15", author: "م. محمد الغامدي", tagAr: "مقارنات", tagEn: "HVAC Comparisons", bodyAr: "<p>مقارنة شاملة توضح الفروق الأساسية في التكلفة وطرق توزيع الهواء وموقع الصيانة لكل نظام.</p>" },
+            { id: 2, titleAr: "متى يكون نظام تدفق الفريون المتغير مناسبًا لمشروعك؟", titleEn: "When is VRF system best for your structure?", date: "2026-06-02", author: "م. رائد الحربي", tagAr: "كفاءة الطاقة", tagEn: "Energy Saving", bodyAr: "<p>تفصيل كامل حول متطلبات تكييف الفريون المتغير وكيف يوفر فواتير الكهرباء.</p>" },
+            { id: 3, titleAr: "ما هي أنظمة المياه المبردة؟ ومتى نستخدمها؟", titleEn: "What are Chilled Water setups and when to use them?", date: "2026-05-18", author: "م. فهد القحطاني", tagAr: "أنظمة ضخمة", tagEn: "Chiller Systems", bodyAr: "<p>دليل كامل عن الشيلرات المركزية ومكوناتها والمشاريع المناسبة لها.</p>" },
+            { id: 4, titleAr: "أهمية الفريش إير في جودة الهواء داخل المباني", titleEn: "The importance of fresh air injection", date: "2026-05-04", author: "قسم الدراسات", tagAr: "جودة الهواء", tagEn: "Air Quality", bodyAr: "<p>تأثير حقن الهواء النقي وسحبه الميكانيكي على صحة الأفراد والحد من مسببات الرطوبة.</p>" },
+            { id: 5, titleAr: "متى يكون التكييف الصحراوي مناسبًا للمشروع؟", titleEn: "When is desert cooling suitable for projects?", date: "2026-04-20", author: "م. علي الشهري", tagAr: "تبريد اقتصادي", tagEn: "Desert Cooling", bodyAr: "<p>شروط تشغيل التبريد التبخيري متعدد المراحل في البيئات الجافة والصناعية.</p>" },
+            { id: 6, titleAr: "أخطاء شائعة في تنفيذ مجاري الهواء", titleEn: "Common mistakes in duct fabrication", date: "2026-04-12", author: "مراقبة الجودة", tagAr: "صناعة الصاج", tagEn: "Duct Layouts", bodyAr: "<p>استعراض لمشكلات تسرب ضغط الهواء ومكافحتها باتباع دليل SMACNA.</p>" },
+            { id: 7, titleAr: "لماذا تعتبر دراسة الأحمال الحرارية خطوة أساسية قبل التسعير؟", titleEn: "Why thermal HAP modeling is key before quotation", date: "2026-03-28", author: "مكتب التصاميم", tagAr: "دراسات فنية", tagEn: "Heat Loads Sizing", bodyAr: "<p>الحد من الهدر المالي الناجم عن تضخيم قدرات التكييف بطرق غير مدروسة.</p>" },
+            { id: 8, titleAr: "أهمية الاختبار والتشغيل قبل تسليم أنظمة التكييف", titleEn: "Importance of commissioning", date: "2026-03-15", author: "قسم الفحص والمطابقة", tagAr: "توازن الهواء", tagEn: "Testing & Air Balance", bodyAr: "<p>تفاصيل عملية توازن الهواء وتوازن تدفق المياه المثلجة للتأكد من فاعلية التبريد.</p>" },
+            { id: 9, titleAr: "كيف تختار نظام التكييف المناسب للفيلا أو المشروع التجاري؟", titleEn: "How to choose the ideal AC system", date: "2026-02-28", author: "استشارات هندسية", tagAr: "مستشار التكييف", tagEn: "AC Sizing Advisor", bodyAr: "<p>معايير تحديد النظام الأفضل بناءً على المخطط المعماري والميزانية الاستثمارية للمالك.</p>" },
+            { id: 10, titleAr: "دور التنسيق بين الكهرباء والحريق والسباكة والتكييف في تقليل مشاكل الموقع", titleEn: "MEP systems coordination role", date: "2026-02-10", author: "مكتب التنسيق MEP", tagAr: "تنسيق الأنظمة", tagEn: "MEP Coordination", bodyAr: "<p>أهمية مخططات التنسيق المشتركة لتجنب التداخل والكسر.</p>" }
+        ];
+    </script>
+
+    <script>
+        // Language Switch Engine
+        function toggleLanguage() {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            document.documentElement.setAttribute('lang', currentLang);
+            document.body.setAttribute('lang', currentLang);
+            document.body.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+
+            // Refresh UI components
+            renderSectors();
+            renderSystemsSidebar();
+            renderFieldGallery();
+            renderProjects();
+            renderACComparison();
+            renderBlogGrid();
+
+            // Re-render currently selected active systems tab details under new language rules
+            const activeTab = document.querySelector('#systems-tab-list .text-brandRed');
+            if (activeTab) {
+                const sysKey = activeTab.id.replace('tab-', '');
+                renderSystemDetails(sysKey);
+            }
+
+            // Sync any live calculator components
+            calculateEstimates();
+
+            lucide.createIcons();
+        }
+
+        // Sector Card Renderer
+        function renderSectors() {
+            const container = document.getElementById('sectors-grid-container');
+            if (!container) return;
+            container.innerHTML = sectorsData.map(s => `
+                <div class="p-6 bg-brandLight hover:bg-white rounded-xl border border-gray-150 shadow-sm hover:shadow-lg transition-all text-right ltr:text-left">
+                    <span class="text-brandRed text-lg font-black block mb-2 font-mono">0${s.id}</span>
+                    <h4 class="font-extrabold text-brandNavy text-base mb-2">
+                        <span class="ar-text">${s.arTitle}</span><span class="en-text">${s.enTitle}</span>
+                    </h4>
+                    <p class="text-xs text-gray-500 leading-relaxed">
+                        <span class="ar-text">${s.arDesc}</span><span class="en-text">${s.enDesc}</span>
+                    </p>
+                </div>
+            `).join('');
+        }
+
+        // Systems Sidebar Navigation Renderer
+        function renderSystemsSidebar() {
+            const list = document.getElementById('systems-tab-list');
+            if (!list) return;
+
+            let keys = Object.keys(servicesDatabase);
+            list.innerHTML = keys.map((key, index) => {
+                const item = servicesDatabase[key];
+                return `
+                    <button onclick="switchSystemTab('${key}')" id="tab-${key}"
+                        class="w-full text-right ltr:text-left p-4 hover:bg-brandLight text-xs md:text-sm font-bold flex items-center justify-between text-gray-600 transition-all">
+                        <span>${index + 1}. <span class="ar-text">${item.arTitle}</span><span class="en-text">${item.enTitle}</span></span>
+                        <i data-lucide="chevron-left" class="w-4 h-4 rtl:block ltr:hidden"></i>
+                        <i data-lucide="chevron-right" class="w-4 h-4 ltr:block rtl:hidden"></i>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function switchSystemTab(sysKey) {
+            document.querySelectorAll('#systems-tab-list button').forEach(btn => {
+                btn.classList.remove('text-brandRed', 'bg-brandLight');
+                btn.classList.add('text-gray-600');
+            });
+
+            const targetTab = document.getElementById('tab-' + sysKey);
+            if (targetTab) {
+                targetTab.classList.remove('text-gray-600');
+                targetTab.classList.add('text-brandRed', 'bg-brandLight');
+            }
+
+            renderSystemDetails(sysKey);
+        }
+
+        function renderSystemDetails(sysKey) {
+            const data = servicesDatabase[sysKey];
+            if (!data) return;
+
+            const container = document.getElementById('content-system-pane');
+
+            let scopeAr = data.arScope.map(sc => `<li class="flex items-center gap-2 text-xs text-gray-700 font-semibold bg-white p-2.5 rounded-lg border border-gray-100 shadow-sm"><i data-lucide="check" class="text-green-500 w-4 h-4"></i> ${sc}</li>`).join('');
+            let scopeEn = data.enScope.map(sc => `<li class="flex items-center gap-2 text-xs text-gray-700 font-semibold bg-white p-2.5 rounded-lg border border-gray-100 shadow-sm"><i data-lucide="check" class="text-green-500 w-4 h-4"></i> ${sc}</li>`).join('');
+
+            let suitableAr = data.arSuitable.map(su => `<span class="bg-brandNavy/5 text-brandNavy px-3 py-1.5 rounded-md text-xs font-bold border border-brandNavy/10">${su}</span>`).join('');
+            let suitableEn = data.enSuitable.map(su => `<span class="bg-brandNavy/5 text-brandNavy px-3 py-1.5 rounded-md text-xs font-bold border border-brandNavy/10">${su}</span>`).join('');
+
+            // Action button determination: Maintenance WhatsApp or Request Quote Form
+            let buttonHtml = '';
+            if (data.isMaintenance) {
+                buttonHtml = `
+                    <div class="pt-4 border-t border-gray-100 flex flex-col sm:flex-row items-center gap-3">
+                        <a href="https://wa.me/966539207180" target="_blank" class="w-full sm:w-auto bg-[#25D366] text-white hover:bg-green-600 px-6 py-3.5 rounded-lg font-bold text-sm flex items-center justify-center gap-2 transition-all shadow-md">
+                            <i data-lucide="message-square" class="w-5 h-5"></i>
+                            <span class="ar-text">تواصل مع قسم الصيانة</span><span class="en-text">Contact O&M Team</span>
+                        </a>
+                    </div>
+                `;
+            } else {
+                buttonHtml = `
+                    <div class="pt-4 border-t border-gray-100">
+                        <a href="#quote" class="inline-flex items-center gap-2 bg-brandRed hover:bg-red-800 text-white px-6 py-3.5 rounded-lg font-bold text-sm transition-all shadow shadow-brandRed/25">
+                            <i data-lucide="file-spreadsheet" class="w-4 h-4"></i>
+                            <span class="ar-text">طلب عرض سعر</span><span class="en-text">Request Quotation</span>
+                        </a>
+                    </div>
+                `;
+            }
+
+            // Fixed: "Service Details" badge is now fully Arabic-aware ('تفاصيل الخدمة')
+            container.innerHTML = `
+                <div class="space-y-6 text-right ltr:text-left">
+                    <span class="bg-brandRed/10 text-brandRed px-3 py-1 rounded-full text-xs font-bold uppercase inline-block font-mono">
+                        <span class="ar-text">تفاصيل الخدمة</span><span class="en-text">Service Details</span>
+                    </span>
+                    <h3 class="text-2xl font-black text-brandNavy">
+                        <span class="ar-text">${data.arTitle}</span><span class="en-text">${data.enTitle}</span>
+                    </h3>
+                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed whitespace-pre-line">
+                        <span class="ar-text">${data.arDesc}</span><span class="en-text">${data.enDesc}</span>
+                    </p>
+
+                    <div>
+                        <h4 class="font-bold text-sm text-brandDark mb-3">
+                            <span class="ar-text">نطاق العمل:</span><span class="en-text">Scope of Work:</span>
+                        </h4>
+                        <ul class="grid sm:grid-cols-2 gap-2 ar-text">${scopeAr}</ul>
+                        <ul class="grid sm:grid-cols-2 gap-2 en-text">${scopeEn}</ul>
+                    </div>
+
+                    <div>
+                        <h4 class="font-bold text-sm text-brandDark mb-3">
+                            <span class="ar-text">مناسبة للمشاريع:</span><span class="en-text">Suitable Projects:</span>
+                        </h4>
+                        <div class="flex flex-wrap gap-2 ar-text">${suitableAr}</div>
+                        <div class="flex flex-wrap gap-2 en-text">${suitableEn}</div>
+                    </div>
+
+                    ${buttonHtml}
+                </div>
+            `;
+            lucide.createIcons();
+        }
+
+        function calculateEstimates() {
+            const area = parseFloat(document.getElementById('calc-area').value) || 0;
+            const factor = parseFloat(document.getElementById('calc-factor').value) || 120;
+
+            // Formula: Tons (TR) = Area / Factor
+            const resultTon = (area / (factor / 12) / 12).toFixed(1);
+
+            // Set results parameters
+            document.getElementById('calc-out-ton').innerText = resultTon > 0 ? resultTon : '0.0';
+
+            // Suggestions mapping logic
+            const calcSysAr = document.getElementById('calc-out-sys').querySelector('.ar-text');
+            const calcSysEn = document.getElementById('calc-out-sys').querySelector('.en-text');
+
+            if (area < 120) {
+                calcSysAr.innerText = "تكييف مخفي كونسيلد";
+                calcSysEn.innerText = "Concealed Ducted AC System";
+            } else if (area >= 120 && area < 400) {
+                calcSysAr.innerText = "أنظمة تدفق الفريون المتغير";
+                calcSysEn.innerText = "Variable Refrigerant Flow (VRF/VRV)";
+            } else if (area >= 400 && area < 1000) {
+                calcSysAr.innerText = "تكييف مركزي باكج (Central Package AC)";
+                calcSysEn.innerText = "Central Package Air Conditioning Units";
+            } else {
+                calcSysAr.innerText = "محطات مياه مبردة وتشيلرات مركزية (Chilled Water)";
+                calcSysEn.innerText = "Central Chilled Water Plant Rooms";
+            }
+        }
+
+        function renderProjects() {
+            const container = document.getElementById('projects-grid-container');
+            const filterContainer = document.getElementById('project-filters');
+            if (!container || !filterContainer) return;
+
+            // Render filter buttons based on Sectors + All option
+            const sectors = [
+                { id: "all", ar: "الكل", en: "All" },
+                { id: "villa", ar: "الفلل والقصور", en: "Villas" },
+                { id: "commercial", ar: "المجمعات التجارية", en: "Malls" },
+                { id: "offices", ar: "المباني الإدارية والمكاتب", en: "Offices" },
+                { id: "school", ar: "المدارس والمنشآت التعليمية", en: "Schools" },
+                { id: "hotel", ar: "الأبراج والفنادق", en: "Hotels" },
+                { id: "factory", ar: "المصانع والمستودعات", en: "Factories" },
+                { id: "mosque", ar: "المساجد والجوامع", en: "Mosques" },
+                { id: "gov", ar: "المشاريع الحكومية", en: "Government" }
+            ];
+
+            filterContainer.innerHTML = sectors.map(sec => `
+                <button onclick="filterProjects('${sec.id}')" id="p-filter-${sec.id}"
+                    class="px-4 py-2 rounded-full text-xs font-bold border transition-all ${currentProjectCategory === sec.id ? 'bg-brandNavy text-white border-brandNavy shadow' : 'bg-brandLight text-brandDark border-gray-200 hover:bg-gray-100'}">
+                    <span class="ar-text">${sec.ar}</span><span class="en-text">${sec.en}</span>
+                </button>
+            `).join('');
+
+            // Filter items
+            const filtered = projectsData.filter(p => currentProjectCategory === 'all' || p.category === currentProjectCategory);
+
+            container.innerHTML = filtered.map(p => `
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-lg transition-all text-right ltr:text-left">
+                    <div class="bg-brandNavy text-white p-4">
+                        <span class="text-xs bg-brandRed text-white px-2 py-0.5 rounded font-bold">${p.cap}</span>
+                        <h4 class="font-extrabold text-sm mt-2">
+                            <span class="ar-text">${p.nameAr}</span><span class="en-text">${p.nameEn}</span>
+                        </h4>
+                    </div>
+                    <div class="p-5 text-xs space-y-2">
+                        <p class="text-gray-500">
+                            <strong>المدينة:</strong> <span class="ar-text">${p.cityAr}</span><span class="en-text">${p.cityEn}</span>
+                        </p>
+                        <p class="text-gray-500">
+                            <strong>نطاق النظام:</strong> <span class="ar-text">${p.systemAr}</span><span class="en-text">${p.systemEn}</span>
+                        </p>
+                        <p class="text-gray-500">
+                            <strong>الحالة:</strong> <span class="text-green-600 font-bold"><span class="ar-text">${p.statusAr}</span><span class="en-text">${p.statusEn}</span></span>
+                        </p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterProjects(cat) {
+            currentProjectCategory = cat;
+            renderProjects();
+        }
+
+        function renderFieldGallery() {
+            const container = document.getElementById('field-gallery-grid');
+            const filterContainer = document.getElementById('gallery-filters');
+            if (!container || !filterContainer) return;
+
+            const cats = [
+                { id: "all", ar: "الكل", en: "All" },
+                { id: "vrf", ar: "نظام تدفق الفريون المتغير", en: "VRF" },
+                { id: "package", ar: "نظام باكج", en: "Package" },
+                { id: "chilled", ar: "أنظمة المياه المبردة", en: "Chilled Water" },
+                { id: "concealed", ar: "التكييف المخفي", en: "Concealed AC" },
+                { id: "desert", ar: "التكييف الصحراوي", en: "Desert Cooling" },
+                { id: "duct", ar: "تصنيع وتركيب الدكت", en: "Ductwork" },
+                { id: "ventilation", ar: "أنظمة التهوية والفريش إير", en: "Ventilation" },
+                { id: "trays", ar: "مسارات الكابل تراي", en: "Cable Trays" },
+                { id: "insulation", ar: "أعمال العزل", en: "Insulation" },
+                { id: "diffuser", ar: "مخارج توزيع الهواء", en: "Air Outlets" }
+            ];
+
+            filterContainer.innerHTML = cats.map(c => `
+                <button onclick="filterGallery('${c.id}')" id="g-filter-${c.id}"
+                    class="px-4 py-2 rounded-lg text-xs font-bold border transition-all ${currentGalleryCategory === c.id ? 'bg-brandNavy text-white border-brandNavy shadow' : 'bg-white text-brandDark border-gray-200 hover:bg-brandLight'}">
+                    <span class="ar-text">${c.ar}</span><span class="en-text">${c.en}</span>
+                </button>
+            `).join('');
+
+            const filtered = fieldGalleryData.filter(g => currentGalleryCategory === 'all' || g.type === currentGalleryCategory);
+
+            container.innerHTML = filtered.map(g => `
+                <div class="relative rounded-xl overflow-hidden group shadow-sm hover:shadow-xl transition-all border border-gray-200">
+                    <img src="${g.img}" alt="${g.titleEn}" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-brandDark/90 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-4 text-white text-right ltr:text-left">
+                        <h4 class="font-extrabold text-xs">
+                            <span class="ar-text">${g.titleAr}</span><span class="en-text">${g.titleEn}</span>
+                        </h4>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterGallery(cat) {
+            currentGalleryCategory = cat;
+            renderFieldGallery();
+        }
+
+        function renderACComparison() {
+            const container = document.getElementById('comparison-cards-container');
+            if (!container) return;
+
+            let keys = Object.keys(comparisonDatabase);
+            container.innerHTML = keys.map(key => {
+                const item = comparisonDatabase[key];
+                return `
+                    <div class="p-6 bg-brandLight rounded-xl border border-gray-250 hover:shadow-md transition-all text-right ltr:text-left flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs text-brandRed font-black block mb-2">${item.score}</span>
+                            <h4 class="font-extrabold text-brandNavy text-lg mb-3">
+                                <span class="ar-text">${item.titleAr}</span><span class="en-text">${item.titleEn}</span>
+                            </h4>
+                            <p class="text-xs text-gray-600 leading-relaxed mb-6">
+                                <span class="ar-text">${item.textAr}</span><span class="en-text">${item.textEn}</span>
+                            </p>
+                        </div>
+                        <a href="#services?sys=${key}" class="text-xs text-brandRed font-bold flex items-center gap-1.5 self-start">
+                            <span class="ar-text">استعرض التفاصيل الفنية</span><span class="en-text">View Specs</span>
+                            <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                `;
+            }).join('');
+            lucide.createIcons();
+        }
+
+        function renderBlogGrid() {
+            const container = document.getElementById('blog-grid-container');
+            if (!container) return;
+
+            container.innerHTML = blogDatabase.map(post => `
+                <div class="bg-brandLight border border-gray-200 rounded-xl p-6 hover:shadow-md transition-all flex flex-col justify-between text-right ltr:text-left">
+                    <div>
+                        <span class="text-[10px] bg-brandNavy/10 text-brandNavy px-2.5 py-1 rounded font-bold">
+                            <span class="ar-text">${post.tagAr}</span><span class="en-text">${post.tagEn}</span>
+                        </span>
+                        <h3 class="text-base font-extrabold text-brandDark mt-3 mb-2 leading-snug">
+                            <span class="ar-text">${post.titleAr}</span><span class="en-text">${post.titleEn}</span>
+                        </h3>
+                        <p class="text-xs text-gray-500 leading-relaxed mb-4">
+                            <span class="ar-text">${post.bodyAr ? post.bodyAr.replace(/<[^>]*>/g, '').substring(0, 100) + '...' : ''}</span>
+                        </p>
+                    </div>
+                    <div class="flex justify-between items-center pt-4 border-t border-gray-200 text-xs font-mono">
+                        <span class="text-gray-400 font-mono">${post.date}</span>
+                        <button onclick="showBlogPost(${post.id})" class="text-brandRed font-bold hover:underline flex items-center gap-1">
+                            <span class="ar-text">اقرأ المقال بالكامل</span><span class="en-text">Read More</span>
+                            <i data-lucide="chevron-left" class="w-4 h-4 rtl:block hidden"></i>
+                            <i data-lucide="chevron-right" class="w-4 h-4 ltr:block hidden"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+            lucide.createIcons();
+        }
+
+        function showBlogPost(id) {
+            const post = blogDatabase.find(p => p.id === id);
+            if (!post) return;
+
+            const headerData = document.getElementById('post-header-data');
+            const bodyContent = document.getElementById('post-body-content');
+
+            headerData.innerHTML = `
+                <span class="bg-brandRed/20 text-brandCyan border border-brandCyan/40 px-3 py-1 rounded text-xs font-bold uppercase mb-4 inline-block">
+                    <span class="ar-text">${post.tagAr}</span><span class="en-text">${post.tagEn}</span>
+                </span>
+                <span class="text-xs text-gray-300 block mb-2 font-mono">${post.date}</span>
+                <h1 class="text-2xl sm:text-3xl font-extrabold leading-tight">
+                    <span class="ar-text">${post.titleAr}</span><span class="en-text">${post.titleEn}</span>
+                </h1>
+            `;
+
+            bodyContent.innerHTML = `
+                <div class="ar-text text-right ltr:text-left">${post.bodyAr}</div>
+                <div class="en-text text-right ltr:text-left">${post.bodyAr}</div>
+            `;
+
+            navigateTo('#blog');
+        }
+
+        // Quote Request Files Selection
+        function triggerFileUpload() {
+            document.getElementById('quote-file-picker').click();
+        }
+
+        function handleFileSelected(event) {
+            const file = event.target.files[0];
+            const display = document.getElementById('file-selection-name');
+            if (file) {
+                display.classList.remove('hidden');
+                display.innerText = `📄 ${file.name} (${(file.size / (1024 * 1024)).toFixed(2)} MB)`;
+            } else {
+                display.classList.add('hidden');
+            }
+        }
+
+        function handleQuoteSubmit(event) {
+            event.preventDefault();
+            showSuccessModal();
+        }
+
+        function showSuccessModal() {
+            const modal = document.getElementById('success-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            setTimeout(() => {
+                modal.querySelector('div').classList.remove('scale-95');
+                modal.querySelector('div').classList.add('scale-100');
+            }, 10);
+        }
+
+        function closeSuccessModal() {
+            const modal = document.getElementById('success-modal');
+            modal.querySelector('div').classList.remove('scale-100');
+            modal.querySelector('div').classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }, 200);
+        }
+
+        function navigateTo(hash) {
+            const targetId = hash ? hash.split('?')[0].replace('#', '') : 'home';
+            // Included 'calculator' inside valid views catalog
+            const validViews = ['home', 'about', 'services', 'calculator', 'projects', 'comparison', 'blog', 'post', 'quote'];
+            const viewToLoad = validViews.includes(targetId) ? targetId : 'home';
+
+            document.querySelectorAll('.page-view').forEach(view => {
+                view.classList.remove('active');
+            });
+
+            const activeView = document.getElementById('view-' + viewToLoad);
+            if (activeView) {
+                activeView.classList.add('active');
+            }
+
+            // Subsystem parameter detection
+            if (viewToLoad === 'services' && hash.includes('sys=')) {
+                const sysKey = hash.split('sys=')[1];
+                if (servicesDatabase[sysKey]) {
+                    switchSystemTab(sysKey);
+                }
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            lucide.createIcons();
+            initAnimations();
+        }
+
+        window.addEventListener('hashchange', () => {
+            navigateTo(window.location.hash);
+            if (mobileMenu.classList.contains('flex')) toggleMenu();
+        });
+
+        window.addEventListener('load', () => {
+            renderSectors();
+            renderSystemsSidebar();
+            renderFieldGallery();
+            renderProjects();
+            renderACComparison();
+            renderBlogGrid();
+            switchSystemTab('chilled');
+            calculateEstimates(); // Calibrate estimator values immediately
+            navigateTo(window.location.hash);
+        });
+
+        const header = document.getElementById('header');
+        const navLinks = document.querySelectorAll('.desktop-nav-link');
+        const ctaBtn = document.getElementById('desktop-cta-btn');
+        const menuIcon = document.getElementById('mobile-menu-icon');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const langBtn = document.getElementById('lang-btn');
+
+        window.addEventListener('scroll', () => {
+            const isScrolled = window.scrollY > 50;
+            if (isScrolled) {
+                header.classList.remove('bg-transparent', 'py-4');
+                header.classList.add('bg-white', 'shadow-md', 'py-3');
+                navLinks.forEach(link => {
+                    link.classList.remove('text-gray-100');
+                    link.classList.add('text-brandDark');
+                });
+                ctaBtn.classList.remove('bg-white', 'text-brandRed', 'hover:bg-gray-100');
+                ctaBtn.classList.add('bg-brandRed', 'text-white', 'hover:bg-red-800');
+                menuIcon.classList.replace('text-white', 'text-brandDark');
+                langBtn.classList.remove('text-white', 'bg-white/10', 'border-white/20', 'hover:bg-white/20');
+                langBtn.classList.add('text-brandDark', 'bg-gray-100', 'border-gray-200', 'hover:bg-gray-200');
+            } else {
+                header.classList.add('bg-transparent', 'py-4');
+                header.classList.remove('bg-white', 'shadow-md', 'py-3');
+                navLinks.forEach(link => {
+                    link.classList.remove('text-brandDark');
+                    link.classList.add('text-gray-100');
+                });
+                ctaBtn.classList.add('bg-white', 'text-brandRed', 'hover:bg-gray-100');
+                ctaBtn.classList.remove('bg-brandRed', 'text-white', 'hover:bg-red-800');
+                menuIcon.classList.replace('text-brandDark', 'text-white');
+                langBtn.classList.add('text-white', 'bg-white/10', 'border-white/20', 'hover:bg-white/20');
+                langBtn.classList.remove('text-brandDark', 'bg-gray-100', 'border-gray-200', 'hover:bg-gray-200');
+            }
+        });
+
+        // Mobile Menu Toggler
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        function toggleMenu() {
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('flex');
+            const isOpen = mobileMenu.classList.contains('flex');
+
+            if (isOpen) {
+                menuIcon.setAttribute('data-lucide', 'x');
+                header.classList.add('bg-white', 'shadow-md', 'py-3');
+            } else {
+                menuIcon.setAttribute('data-lucide', 'menu');
+                if (window.scrollY <= 50) {
+                    header.classList.remove('bg-white', 'shadow-md', 'py-3');
+                }
+            }
+            lucide.createIcons();
+        }
+        mobileMenuBtn.addEventListener('click', toggleMenu);
+
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px 0px -50px 0px',
+            threshold: 0.1
+        };
+
+        const scrollObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        function initAnimations() {
+            document.querySelectorAll('.fade-up, .fade-right, .fade-left, .fade-in').forEach(el => {
+                el.classList.remove('visible');
+                scrollObserver.observe(el);
+            });
+        }
+    </script>
+</body>
+
+</html>
